@@ -319,7 +319,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 358022,Connor Hellebuyck,NJ,G,8476945,Connor Hellebuyck,exact,2026-10-27,2026-11-28
 58481,Dawson Mercer,NJ,F,8482110,Dawson Mercer,exact,2026-10-22,2026-10-22
 218074,Dougie Hamilton,NJ,D,8476462,Dougie Hamilton,exact,2026-10-17,2026-11-28
-348305,Evan Rodrigues,NJ,F,8478542,Evan Rodrigues,exact,2026-10-20,2026-11-26
+348305,Evan Rodrigues,NJ,F,8478542,Evan Rodrigues,exact,2026-10-20,2026-11-28
 218073,Jack Hughes,NJ,F,8481559,Jack Hughes,exact,2026-10-17,2026-11-28
 218123,Jake Allen,NJ,G,8474596,Jake Allen,exact,2026-10-20,2026-11-10
 62147,Jesper Boqvist,NJ,F,8480003,Jesper Boqvist,exact,2026-11-09,2026-11-18
@@ -430,11 +430,12 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 349247,Joseph Woll,PHI,G,8479361,Joseph Woll,exact,2026-10-19,2026-11-28
 218271,Matvei Michkov,PHI,F,8484387,Matvei Michkov,exact,2026-10-17,2026-11-28
 349872,Michael Bunting,PHI,F,8478047,Michael Bunting,exact,2026-11-19,2026-11-28
-89321,Nick Seeler,PHI,D,8476372,Nick Seeler,exact,2026-10-24,2026-11-21
+89321,Nick Seeler,PHI,D,8476372,Nick Seeler,exact,2026-10-24,2026-11-28
 348292,Noel Acciari,PHI,F,8478569,Noel Acciari,exact,2026-11-21,2026-11-25
 313784,Oliver Bonk,PHI,D,8484148,Oliver Bonk,exact,2026-10-19,2026-11-05
 218221,Owen Tippett,PHI,F,8480015,Owen Tippett,exact,2026-10-17,2026-11-28
 311148,Porter Martone,PHI,F,8485406,Porter Martone,exact,2026-10-19,2026-11-28
+60729,Rasmus Ristolainen,PHI,D,8477499,Rasmus Ristolainen,exact,2026-11-28,2026-11-28
 218296,Sean Couturier,PHI,F,8476461,Sean Couturier,exact,2026-10-19,2026-11-15
 348453,Simon Benoit,PHI,D,8481122,Simon Benoit,exact,2026-10-24,2026-11-28
 218222,Travis Konecny,PHI,F,8478439,Travis Konecny,exact,2026-11-01,2026-11-28
@@ -673,5 +674,5 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 218574,Pierre-Luc Dubois,WSH,F,8479400,Pierre-Luc Dubois,exact,2026-10-28,2026-11-28
 233970,Ryan Leonard,WSH,F,8484186,Ryan Leonard,exact,2026-10-20,2026-11-28
 305825,Timothy Liljegren,WSH,D,8480043,Timothy Liljegren,exact,2026-11-01,2026-11-21
-218567,Tom Wilson,WSH,F,8476880,Tom Wilson,exact,2026-10-17,2026-11-27
+218567,Tom Wilson,WSH,F,8476880,Tom Wilson,exact,2026-10-17,2026-11-28
 347845,Vincent Desharnais,WSH,D,8479576,Vincent Desharnais,exact,2026-10-20,2026-10-24
