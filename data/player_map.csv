@@ -85,7 +85,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 218704,Shayne Gostisbehere,CAR,D,8476906,Shayne Gostisbehere,exact,2026-10-17,2026-11-28
 226405,Taylor Hall,CAR,F,8475791,Taylor Hall,exact,2026-10-17,2026-11-28
 218684,William Carrier,CAR,F,8477478,William Carrier,exact,2026-10-20,2026-11-28
-218255,Adam Fantilli,CBJ,F,8484166,Adam Fantilli,exact,2026-10-17,2026-11-27
+218255,Adam Fantilli,CBJ,F,8484166,Adam Fantilli,exact,2026-10-17,2026-11-29
 350236,Cam Talbot,CBJ,G,8475660,Cam Talbot,exact,2026-10-18,2026-11-25
 265265,Charlie Coyle,CBJ,F,8475745,Charlie Coyle,exact,2026-10-17,2026-11-27
 218260,Cole Sillinger,CBJ,F,8482705,Cole Sillinger,exact,2026-10-20,2026-11-24
@@ -101,7 +101,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 346507,Ryan Lomberg,CBJ,F,8479066,Ryan Lomberg,exact,2026-11-17,2026-11-17
 218259,Sean Monahan,CBJ,F,8477497,Sean Monahan,exact,2026-10-17,2026-11-06
 362157,Steven Lorentz,CBJ,F,8478904,Steven Lorentz,exact,2026-11-17,2026-11-17
-346508,Valeri Nichushkin,CBJ,F,8477501,Valeri Nichushkin,exact,2026-10-20,2026-11-25
+346508,Valeri Nichushkin,CBJ,F,8477501,Valeri Nichushkin,exact,2026-10-20,2026-11-29
 218289,Zach Werenski,CBJ,D,8478460,Zach Werenski,exact,2026-10-17,2026-11-27
 235429,Adam Klapka,CGY,F,8483609,Adam Klapka,exact,2026-10-18,2026-11-27
 360187,Arsenii Sergeev,CGY,G,8482949,Arsenii Sergeev,exact,2026-10-31,2026-10-31
@@ -656,6 +656,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 359976,Nico Daws,WPG,G,,,conflict(8482076),2026-11-10,2026-11-28
 125175,Nino Niederreiter,WPG,F,8475799,Nino Niederreiter,exact,2026-11-08,2026-11-25
 349040,Stuart Skinner,WPG,G,8479973,Stuart Skinner,exact,2026-10-20,2026-11-27
+348830,Viggo Bjorck,WPG,F,8486025,Viggo Björck,exact,2026-11-29,2026-11-29
 218565,Alex Ovechkin,WSH,F,8471214,Alex Ovechkin,exact,2026-10-17,2026-11-28
 347840,Alex Tuch,WSH,F,8477949,Alex Tuch,exact,2026-10-20,2026-11-28
 184753,Aliaksei Protas,WSH,F,8481656,Aliaksei Protas,exact,2026-10-17,2026-11-28
