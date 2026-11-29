@@ -1,4 +1,32 @@
 {
- "updated_at": "2026-11-29T07:14Z",
- "lines": {}
+ "updated_at": "2026-11-29T22:38Z",
+ "lines": {
+  "2026-11-30|218255|sog": {
+   "line": 2.5,
+   "side": "over",
+   "prob": 0.5136,
+   "prob_cal": 0.5053,
+   "p_over": 0.5136,
+   "p_under": 0.4864,
+   "pp_proj_id": "17619614"
+  },
+  "2026-11-30|346508|sog": {
+   "line": 1.5,
+   "side": "over",
+   "prob": 0.5485,
+   "prob_cal": 0.5189,
+   "p_over": 0.5485,
+   "p_under": 0.4515,
+   "pp_proj_id": "17619601"
+  },
+  "2026-11-30|348830|sog": {
+   "line": 1.5,
+   "side": "under",
+   "prob": 0.686,
+   "prob_cal": 0.5726,
+   "p_over": 0.314,
+   "p_under": 0.686,
+   "pp_proj_id": "17617634"
+  }
+ }
 }
