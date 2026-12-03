@@ -157,7 +157,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 58242,Devon Toews,COL,D,8478038,Devon Toews,exact,2026-10-19,2026-12-03
 348482,Fedor Svechkov,COL,F,8482768,Fedor Svechkov,exact,2026-11-25,2026-11-25
 58240,Gabriel Landeskog,COL,F,8476455,Gabriel Landeskog,exact,2026-10-20,2026-12-03
-348296,Jaden Schwartz,COL,F,8475768,Jaden Schwartz,exact,2026-10-23,2026-12-01
+348296,Jaden Schwartz,COL,F,8475768,Jaden Schwartz,exact,2026-10-23,2026-12-03
 218317,Josh Manson,COL,D,8476312,Josh Manson,exact,2026-10-19,2026-10-28
 61869,Logan O'Connor,COL,F,8481186,Logan O'Connor,exact,2026-11-25,2026-11-27
 172042,Mackenzie Blackwood,COL,G,8478406,Mackenzie Blackwood,exact,2026-10-19,2026-12-03
@@ -169,7 +169,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 348518,Noah Juulsen,COL,D,8478454,Noah Juulsen,exact,2026-10-20,2026-12-03
 219189,Parker Kelly,COL,F,8480448,Parker Kelly,exact,2026-10-23,2026-11-10
 221796,Sam Malinski,COL,D,8484258,Sam Malinski,exact,2026-10-23,2026-12-03
-215796,Scott Wedgewood,COL,G,8475809,Scott Wedgewood,exact,2026-10-20,2026-11-28
+215796,Scott Wedgewood,COL,G,8475809,Scott Wedgewood,exact,2026-10-20,2026-12-03
 348483,T.J. Hughes,COL,F,8486171,T.J. Hughes,exact,2026-10-19,2026-12-03
 303128,Arttu Hyry,DAL,F,8484938,Arttu Hyry,exact,2026-10-29,2026-12-03
 216027,Casey DeSmith,DAL,G,8479193,Casey DeSmith,exact,2026-10-27,2026-11-15
