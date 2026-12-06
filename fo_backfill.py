@@ -33,8 +33,14 @@ def fetch(d1, d2):
          "cayenneExp": f'gameDate>="{d1}" and gameDate<="{d2}" and gameTypeId>=2 and gameTypeId<=3'}
     data = get_json(URL + "?" + urllib.parse.urlencode(q)) or {}
     rows = data.get("data", [])
-    if data.get("total") is not None and data["total"] != len(rows):
-        raise RuntimeError(f"{d1}..{d2}: got {len(rows)} of {data['total']} rows (paging changed?)")
+    total = data.get("total")
+    # If the API stops honouring limit=-1 and returns one page, fetch the rest page by page.
+    while total is not None and len(rows) < total:
+        page = get_json(URL + "?" + urllib.parse.urlencode(dict(q, start=len(rows), limit=100))) or {}
+        more = page.get("data", [])
+        if not more:
+            raise RuntimeError(f"{d1}..{d2}: got {len(rows)} of {total} rows and paging returned nothing more")
+        rows += more
     return rows
 
 

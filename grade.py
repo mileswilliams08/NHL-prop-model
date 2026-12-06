@@ -162,8 +162,10 @@ def grade_book(book):
     sources = {"sog": index(sk, "sog"), "hits": index(sk, "hits"), "blocks": index(sk, "blocked"),
                "toi": index(sk, "toi_sec", 60.0), "saves": index(gk, "saves")}
     fo_path = os.path.join(HIST_DIR, "skater_faceoffs.csv")
+    fo_games = set()
     if os.path.exists(fo_path):
         fo = pd.read_csv(fo_path, usecols=["game_id", "player_id", "fo_won"])
+        fo_games = set(fo["game_id"].astype("int64").astype(str))
         covered = sk[sk["game_id"].isin(set(fo["game_id"]))].merge(fo, on=["game_id", "player_id"], how="left")
         covered["fo_won"] = covered["fo_won"].fillna(0)
         sources["faceoffs"] = index(covered, "fo_won")
@@ -173,7 +175,7 @@ def grade_book(book):
             grade_combos(sources, final_games)
         except Exception as e:   # combos are a bonus; never block the singles
             print(f"combo grading failed: {e!r}")
-    new_rows, pending = [], 0
+    new_rows, pending, fo_stale = [], 0, set()
     for k, (pk, snap_at, mver) in sorted(todo.items()):
         gid, pid, cat = k[1], k[2], k[3]
         row = {f: pk.get(f, "") for f in fields}
@@ -188,6 +190,13 @@ def grade_book(book):
                 pending += 1
             continue
         if cat not in sources:
+            continue
+        if cat == "faceoffs" and gid not in fo_games:
+            # The faceoff counts come from a separate download (fo_backfill.py). If that game isn't in it yet,
+            # wait: a missing game means the download is behind, not that the player didn't play.
+            if (date.today() - date.fromisoformat(k[0])).days > 14:
+                fo_stale.add(gid)
+            pending += 1
             continue
         hit = sources[cat].get((gid, pid))
         if hit is None or hit[0] <= 0:
@@ -207,7 +216,9 @@ def grade_book(book):
                 w.writeheader()
             w.writerows(new_rows)
     res = pd.Series([r["result"] for r in new_rows]).value_counts().to_dict() if new_rows else {}
-    print(f"graded {len(new_rows)} new picks {res}; {pending} still waiting on a final game")
+    print(f"graded {len(new_rows)} new picks {res}; {pending} still waiting on a final game or faceoff counts")
+    if fo_stale:
+        print(f"  WARNING: faceoff counts still missing after 14 days for {len(fo_stale)} games: is fo_backfill.py failing?")
     return 0
 
 
