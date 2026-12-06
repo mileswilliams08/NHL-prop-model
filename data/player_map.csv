@@ -4,13 +4,13 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 268295,Beckett Sennecke,ANA,F,8484762,Beckett Sennecke,exact,2026-10-19,2026-12-06
 215935,Cutter Gauthier,ANA,F,8483445,Cutter Gauthier,exact,2026-10-19,2026-12-06
 272312,Drew Helleson,ANA,D,8481563,Drew Helleson,exact,2026-11-05,2026-11-15
-286762,Ian Moore,ANA,D,8482178,Ian Moore,exact,2026-12-04,2026-12-04
+286762,Ian Moore,ANA,D,8482178,Ian Moore,exact,2026-12-04,2026-12-06
 218355,Jackson LaCombe,ANA,D,8481605,Jackson LaCombe,exact,2026-10-19,2026-12-06
 348959,Jeff Malott,ANA,F,8482408,Jeff Malott,exact,2026-10-29,2026-12-06
 349006,Judd Caulfield,ANA,F,8481538,Judd Caulfield,exact,2026-10-27,2026-12-06
 360351,Laurent Brossoit,ANA,G,8476316,Laurent Brossoit,exact,2026-11-01,2026-12-01
 173423,Leo Carlsson,ANA,F,8484153,Leo Carlsson,exact,2026-10-19,2026-12-06
-218441,Lukas Dostal,ANA,G,8480843,Lukas Dostal,exact,2026-10-20,2026-12-04
+218441,Lukas Dostal,ANA,G,8480843,Lukas Dostal,exact,2026-10-20,2026-12-06
 267739,Mikael Granlund,ANA,F,8475798,Mikael Granlund,exact,2026-10-19,2026-12-06
 268892,Nikita Nesterenko,ANA,F,8481754,Nikita Nesterenko,exact,2026-10-27,2026-11-25
 348960,Noah Warren,ANA,D,8483521,Noah Warren,exact,2026-11-17,2026-11-17
@@ -66,7 +66,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 305143,Sam Carrick,BUF,F,8475842,Sam Carrick,exact,2026-12-03,2026-12-03
 218270,Tage Thompson,BUF,F,8479420,Tage Thompson,exact,2026-10-17,2026-12-06
 268825,Tyson Kozak,BUF,F,8482896,Tyson Kozak,exact,2026-10-24,2026-11-21
-218332,Ukko-Pekka Luukkonen,BUF,G,8480045,Ukko-Pekka Luukkonen,exact,2026-10-17,2026-12-03
+218332,Ukko-Pekka Luukkonen,BUF,G,8480045,Ukko-Pekka Luukkonen,exact,2026-10-17,2026-12-06
 180709,Zach Benson,BUF,F,8484145,Zach Benson,exact,2026-10-21,2026-12-06
 218693,Andrei Svechnikov,CAR,F,8480830,Andrei Svechnikov,exact,2026-10-17,2026-12-03
 273387,Bradly Nadeau,CAR,F,8484203,Bradly Nadeau,exact,2026-10-18,2026-10-20
@@ -149,7 +149,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 172023,Ryan Donato,CHI,F,8477987,Ryan Donato,exact,2026-11-22,2026-12-06
 267760,Ryan Greene,CHI,F,8483450,Ryan Greene,exact,2026-11-22,2026-11-22
 267615,Sam Rinzel,CHI,D,8483506,Sam Rinzel,exact,2026-11-12,2026-12-03
-230115,Spencer Knight,CHI,G,8481519,Spencer Knight,exact,2026-10-17,2026-12-03
+230115,Spencer Knight,CHI,G,8481519,Spencer Knight,exact,2026-10-17,2026-12-06
 216400,Tyler Bertuzzi,CHI,F,8477479,Tyler Bertuzzi,exact,2026-10-17,2026-12-03
 218699,Wyatt Kaiser,CHI,D,8482176,Wyatt Kaiser,exact,2026-10-17,2026-11-30
 218244,Artturi Lehkonen,COL,F,8477476,Artturi Lehkonen,exact,2026-10-20,2026-12-05
@@ -219,7 +219,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 305122,Colton Dach,EDM,F,8482703,Colton Dach,exact,2026-10-20,2026-12-06
 57827,Connor McDavid,EDM,F,8478402,Connor McDavid,exact,2026-10-17,2026-12-06
 304841,Connor Murphy,EDM,D,8476473,Connor Murphy,exact,2026-10-17,2026-12-03
-348862,Devon Levi,EDM,G,8482221,Devon Levi,exact,2026-10-22,2026-12-03
+348862,Devon Levi,EDM,G,8482221,Devon Levi,exact,2026-10-22,2026-12-06
 58024,Evan Bouchard,EDM,D,8480803,Evan Bouchard,exact,2026-10-17,2026-12-06
 233936,Jake Walman,EDM,D,8478013,Jake Walman,exact,2026-10-17,2026-10-26
 240350,Kasperi Kapanen,EDM,F,8477953,Kasperi Kapanen,exact,2026-10-20,2026-12-06
@@ -302,7 +302,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 282765,Alexandre Texier,MTL,F,8480074,Alexandre Texier,exact,2026-10-20,2026-12-02
 218293,Arber Xhekaj,MTL,D,8482964,Arber Xhekaj,exact,2026-11-12,2026-12-06
 348177,Chris Kreider,MTL,F,8475184,Chris Kreider,exact,2026-10-20,2026-10-23
-218266,Cole Caufield,MTL,F,8481540,Cole Caufield,exact,2026-10-17,2026-12-05
+218266,Cole Caufield,MTL,F,8481540,Cole Caufield,exact,2026-10-17,2026-12-06
 368339,Dylan Larkin,MTL,F,,,conflict(8477946),2026-11-23,2026-12-04
 281808,Florian Xhekaj,MTL,F,8484403,Florian Xhekaj,exact,2026-12-02,2026-12-06
 235084,Ivan Demidov,MTL,F,8484984,Ivan Demidov,exact,2026-11-30,2026-12-05
@@ -316,7 +316,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 218267,Lane Hutson,MTL,D,8483457,Lane Hutson,exact,2026-10-17,2026-12-06
 218353,Mike Matheson,MTL,D,8476875,Mike Matheson,exact,2026-10-17,2026-11-14
 218322,Nick Suzuki,MTL,F,8480018,Nick Suzuki,exact,2026-10-17,2026-12-06
-267670,Noah Dobson,MTL,D,8480865,Noah Dobson,exact,2026-10-17,2026-12-05
+267670,Noah Dobson,MTL,D,8480865,Noah Dobson,exact,2026-10-17,2026-12-06
 267671,Oliver Kapanen,MTL,F,8482775,Oliver Kapanen,exact,2026-10-27,2026-10-27
 271488,Owen Beck,MTL,F,8483424,Owen Beck,exact,2026-12-02,2026-12-02
 287948,Phillip Danault,MTL,F,8476479,Phillip Danault,exact,2026-11-10,2026-11-28
@@ -468,12 +468,12 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 218225,Evgeni Malkin,PIT,F,8471215,Evgeni Malkin,exact,2026-10-19,2026-12-06
 267625,Justin Brazeau,PIT,F,8479638,Justin Brazeau,exact,2026-11-11,2026-11-12
 348291,Kaedan Korczak,PIT,D,8481527,Kaedan Korczak,exact,2026-11-07,2026-11-22
-218278,Kris Letang,PIT,D,8471724,Kris Letang,exact,2026-10-22,2026-12-02
+218278,Kris Letang,PIT,D,8471724,Kris Letang,exact,2026-10-22,2026-12-06
 349220,Nick Robertson,PIT,F,8481582,Nick Robertson,exact,2026-10-22,2026-11-19
 218227,Rickard Rakell,PIT,F,8476483,Rickard Rakell,exact,2026-10-17,2026-12-06
 283912,Rutger McGroarty,PIT,F,8483487,Rutger McGroarty,exact,2026-11-22,2026-11-25
 307439,Sebastian Aho,PIT,D,,,unmatched,2026-11-30,2026-11-30
-278599,Sergei Murashov,PIT,G,8483703,Sergei Murashov,exact,2026-10-31,2026-11-30
+278599,Sergei Murashov,PIT,G,8483703,Sergei Murashov,exact,2026-10-31,2026-12-06
 218229,Sidney Crosby,PIT,F,8471675,Sidney Crosby,exact,2026-10-17,2026-12-06
 286525,Tommy Novak,PIT,F,8478438,Tommy Novak,exact,2026-10-31,2026-12-06
 348293,Trevor van Riemsdyk,PIT,D,8477845,Trevor van Riemsdyk,exact,2026-11-22,2026-12-02
@@ -486,15 +486,15 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 272275,Cale Fleury,SEA,D,8479985,Cale Fleury,exact,2026-10-20,2026-12-03
 218325,Chandler Stephenson,SEA,F,8476905,Chandler Stephenson,exact,2026-10-17,2026-12-04
 348772,Curtis Douglas,SEA,F,8480876,Curtis Douglas,exact,2026-11-25,2026-12-03
-268019,Freddy Gaudreau,SEA,F,8477919,Frederick Gaudreau,lastname,2026-11-19,2026-12-04
+268019,Freddy Gaudreau,SEA,F,8477919,Frederick Gaudreau,lastname,2026-11-19,2026-12-06
 286721,Jacob Melanson,SEA,F,8482874,Jacob Melanson,exact,2026-11-21,2026-12-06
 218243,Jared McCann,SEA,F,8477955,Jared McCann,exact,2026-10-20,2026-10-24
-88019,Joey Daccord,SEA,G,8478916,Joey Daccord,exact,2026-11-04,2026-12-04
+88019,Joey Daccord,SEA,G,8478916,Joey Daccord,exact,2026-11-04,2026-12-06
 57897,Jordan Eberle,SEA,F,8474586,Jordan Eberle,exact,2026-10-17,2026-12-06
 272278,Josh Mahura,SEA,D,8479372,Josh Mahura,exact,2026-11-25,2026-11-25
 224583,Kaapo Kakko,SEA,F,8481554,Kaapo Kakko,exact,2026-10-20,2026-12-06
 348315,Mackie Samoskevich,SEA,F,8482713,Mackie Samoskevich,exact,2026-10-20,2026-12-06
-361215,Matthew Wood,SEA,F,,,conflict(8484241),2026-11-04,2026-12-04
+361215,Matthew Wood,SEA,F,,,conflict(8484241),2026-11-04,2026-12-06
 218284,Matty Beniers,SEA,F,8482665,Matty Beniers,exact,2026-10-17,2026-12-06
 313431,Nikke Kokko,SEA,G,8483668,Nikke Kokko,exact,2026-12-03,2026-12-03
 218437,Philipp Grubauer,SEA,G,8475831,Philipp Grubauer,exact,2026-10-20,2026-11-27
@@ -523,7 +523,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 219288,Ty Dellandrea,SJ,F,8480848,Ty Dellandrea,exact,2026-11-21,2026-12-04
 218658,Tyler Toffoli,SJ,F,8475726,Tyler Toffoli,exact,2026-10-19,2026-11-27
 216154,Will Smith,SJ,F,8484227,Will Smith,exact,2026-10-17,2026-12-06
-219956,Yaroslav Askarov,SJ,G,8482137,Yaroslav Askarov,exact,2026-10-19,2026-12-04
+219956,Yaroslav Askarov,SJ,G,8482137,Yaroslav Askarov,exact,2026-10-19,2026-12-06
 277826,Zack Ostapchuk,SJ,F,8482859,Zack Ostapchuk,exact,2026-10-17,2026-11-28
 87966,Alexey Toropchenko,STL,F,8480281,Alexey Toropchenko,exact,2026-10-29,2026-12-06
 348325,Brandon Carlo,STL,D,8478443,Brandon Carlo,exact,2026-11-03,2026-11-05
@@ -538,7 +538,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 287074,Jonatan Berggren,STL,F,8481013,Jonatan Berggren,exact,2026-10-27,2026-11-28
 218341,Jordan Binnington,STL,G,8476412,Jordan Binnington,exact,2026-10-17,2026-11-28
 349281,Justin Barron,STL,D,8482111,Justin Barron,exact,2026-11-25,2026-11-25
-272890,Logan Mailloux,STL,D,8482733,Logan Mailloux,exact,2026-11-14,2026-12-04
+272890,Logan Mailloux,STL,D,8482733,Logan Mailloux,exact,2026-11-14,2026-12-06
 346303,Mason McTavish,STL,F,8482745,Mason McTavish,exact,2026-10-20,2026-12-06
 87698,Nathan Walker,STL,F,8477573,Nathan Walker,exact,2026-11-22,2026-11-22
 218232,Pavel Buchnevich,STL,F,8477402,Pavel Buchnevich,exact,2026-10-17,2026-11-25
@@ -663,7 +663,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 62488,Dylan DeMelo,WPG,D,8476331,Dylan DeMelo,exact,2026-10-17,2026-11-10
 93174,Dylan Samberg,WPG,D,8480049,Dylan Samberg,exact,2026-10-20,2026-11-27
 282922,Elias Salomonsson,WPG,D,8483510,Elias Salomonsson,exact,2026-10-30,2026-11-05
-218264,Gabriel Vilardi,WPG,F,8480014,Gabriel Vilardi,exact,2026-10-17,2026-11-30
+218264,Gabriel Vilardi,WPG,F,8480014,Gabriel Vilardi,exact,2026-10-17,2026-12-06
 218262,Josh Morrissey,WPG,D,8477504,Josh Morrissey,exact,2026-11-10,2026-12-06
 218261,Kyle Connor,WPG,F,8478398,Kyle Connor,exact,2026-10-17,2026-11-30
 348323,Mario Ferraro,WPG,D,8479983,Mario Ferraro,exact,2026-10-17,2026-12-02
@@ -672,7 +672,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 218354,Neal Pionk,WPG,D,8480145,Neal Pionk,exact,2026-10-17,2026-11-25
 359976,Nico Daws,WPG,G,,,conflict(8482076),2026-11-10,2026-11-28
 125175,Nino Niederreiter,WPG,F,8475799,Nino Niederreiter,exact,2026-11-08,2026-11-25
-349040,Stuart Skinner,WPG,G,8479973,Stuart Skinner,exact,2026-10-20,2026-12-05
+349040,Stuart Skinner,WPG,G,8479973,Stuart Skinner,exact,2026-10-20,2026-12-06
 348324,Tyrel Bauer,WPG,D,8482459,Tyrel Bauer,exact,2026-12-02,2026-12-02
 348830,Viggo Bjorck,WPG,F,8486025,Viggo Björck,exact,2026-11-29,2026-11-30
 218565,Alex Ovechkin,WSH,F,8471214,Alex Ovechkin,exact,2026-10-17,2026-12-03
