@@ -102,7 +102,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 127804,Jet Greaves,CBJ,G,8482982,Jet Greaves,exact,2026-10-17,2026-12-03
 88056,Kent Johnson,CBJ,F,8482660,Kent Johnson,exact,2026-10-20,2026-12-05
 218320,Mathieu Olivier,CBJ,F,8479671,Mathieu Olivier,exact,2026-10-17,2026-11-23
-348690,Matthew Knies,CBJ,F,8482720,Matthew Knies,exact,2026-10-18,2026-12-05
+348690,Matthew Knies,CBJ,F,8482720,Matthew Knies,exact,2026-10-18,2026-12-06
 346507,Ryan Lomberg,CBJ,F,8479066,Ryan Lomberg,exact,2026-11-17,2026-11-17
 218259,Sean Monahan,CBJ,F,8477497,Sean Monahan,exact,2026-10-17,2026-12-05
 362157,Steven Lorentz,CBJ,F,8478904,Steven Lorentz,exact,2026-11-17,2026-11-17
@@ -332,7 +332,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 58481,Dawson Mercer,NJ,F,8482110,Dawson Mercer,exact,2026-10-22,2026-10-22
 218074,Dougie Hamilton,NJ,D,8476462,Dougie Hamilton,exact,2026-10-17,2026-12-05
 348305,Evan Rodrigues,NJ,F,8478542,Evan Rodrigues,exact,2026-10-20,2026-12-03
-218073,Jack Hughes,NJ,F,8481559,Jack Hughes,exact,2026-10-17,2026-12-05
+218073,Jack Hughes,NJ,F,8481559,Jack Hughes,exact,2026-10-17,2026-12-06
 218123,Jake Allen,NJ,G,8474596,Jake Allen,exact,2026-10-20,2026-12-05
 62147,Jesper Boqvist,NJ,F,8480003,Jesper Boqvist,exact,2026-11-09,2026-11-18
 57870,Jesper Bratt,NJ,F,8479407,Jesper Bratt,exact,2026-10-20,2026-12-01
