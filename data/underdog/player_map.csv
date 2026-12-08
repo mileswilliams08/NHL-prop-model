@@ -1,5 +1,5 @@
 pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
-ud:1d7ad6f8-1df2-4e68-819e-7d30bb130132,Alex Killorn,ANA,,8473986,Alex Killorn,exact,2026-11-15,2026-12-06
+ud:1d7ad6f8-1df2-4e68-819e-7d30bb130132,Alex Killorn,ANA,,8473986,Alex Killorn,exact,2026-11-15,2026-12-08
 ud:376d8b56-9aa3-4fa5-b73a-1a3f34d65ed4,Beckett Sennecke,ANA,,8484762,Beckett Sennecke,exact,2026-11-14,2026-12-08
 ud:5b000a94-e947-4196-9262-4b19b194a557,Cutter Gauthier,ANA,,8483445,Cutter Gauthier,exact,2026-11-14,2026-12-08
 ud:2607d74a-33b1-47fe-9306-00f1e04cddc5,Drew Helleson,ANA,,8481563,Drew Helleson,exact,2026-11-15,2026-11-15
@@ -13,7 +13,7 @@ ud:fbd63083-c924-4584-9c40-318ccfc83da3,Lukas Dostal,ANA,G,8480843,Lukas Dostal,
 ud:76fd028a-3d66-4a25-9f50-71f0ee4df833,Mikael Granlund,ANA,,8475798,Mikael Granlund,exact,2026-11-14,2026-12-08
 ud:989d8039-858b-4118-9306-ca5191d12c81,Nico Myatovic,ANA,,8484201,Nico Myatovic,exact,2026-11-24,2026-11-25
 ud:562703bd-826e-4d37-b0ad-908d14816cbb,Roger McQueen,ANA,,8485400,Roger McQueen,exact,2026-11-24,2026-12-01
-ud:be8ec2fb-46a1-4496-abaf-691e7b986f7c,Stian Solberg,ANA,,8484859,Stian Solberg,exact,2026-11-25,2026-12-06
+ud:be8ec2fb-46a1-4496-abaf-691e7b986f7c,Stian Solberg,ANA,,8484859,Stian Solberg,exact,2026-11-25,2026-12-08
 ud:0e642372-35de-47a4-b6ae-f034b0701514,Tim Washe,ANA,,8485512,Tim Washe,exact,2026-11-14,2026-11-15
 ud:20a3bf3a-542d-43ed-9e23-533085699653,Tristan Luneau,ANA,,8483482,Tristan Luneau,exact,2026-11-14,2026-12-06
 ud:3b71da71-5960-444e-ac5f-2de51d094da3,Troy Terry,ANA,,8478873,Troy Terry,exact,2026-11-14,2026-12-08
@@ -26,7 +26,7 @@ ud:52f130af-e1e4-44af-83ec-146ea3b877d7,Elias Lindholm,BOS,,8477496,Elias Lindho
 ud:b3f2fd6d-c2a4-44af-9709-a7507983747b,Fraser Minten,BOS,,8483489,Fraser Minten,exact,2026-11-14,2026-12-08
 ud:dc6336ef-be11-4f73-87a5-69c7d4be4a09,Hampus Lindholm,BOS,,8476854,Hampus Lindholm,exact,2026-11-17,2026-11-18
 ud:b6608d33-c070-4d1d-84e4-6f9db4d34ced,JJ Peterka,BOS,,8482175,JJ Peterka,exact,2026-11-14,2026-12-08
-ud:e3c30a9f-737d-4372-8120-c437c0cfca0f,James Hagens,BOS,,8485395,James Hagens,exact,2026-12-01,2026-12-05
+ud:e3c30a9f-737d-4372-8120-c437c0cfca0f,James Hagens,BOS,,8485395,James Hagens,exact,2026-12-01,2026-12-08
 ud:d2f83b11-2fb0-4724-80c7-ec3a11b952ac,Jeremy Swayman,BOS,G,8480280,Jeremy Swayman,exact,2026-11-14,2026-12-08
 ud:8b631d68-cb1b-4597-be62-0d20eae4545d,Jonathan Aspirot,BOS,,8481219,Jonathan Aspirot,exact,2026-12-01,2026-12-01
 ud:ba699cfc-5f12-4fcb-bec9-7becc3f474aa,Matthew Poitras,BOS,,8483505,Matthew Poitras,exact,2026-12-01,2026-12-01
@@ -66,7 +66,7 @@ ud:520ee2de-a750-4c92-893a-9c0b17da5dac,Logan Stankoven,CAR,,8482702,Logan Stank
 ud:9ec179dc-0de9-4c62-a93b-2804bd131260,Mark Jankowski,CAR,,8476873,Mark Jankowski,exact,2026-11-19,2026-12-05
 ud:e0ad01a2-fd07-4afa-bf40-e5464dbeb838,Nikolaj Ehlers,CAR,,8477940,Nikolaj Ehlers,exact,2026-11-19,2026-12-03
 ud:fb7a4c0c-69bc-4491-8098-5d185065d217,Pyotr Kochetkov,CAR,G,8481611,Pyotr Kochetkov,exact,2026-11-28,2026-12-08
-ud:9f29ce63-0c1b-44ff-be3b-643466b0d7e8,Sean Walker,CAR,,8480336,Sean Walker,exact,2026-11-19,2026-12-05
+ud:9f29ce63-0c1b-44ff-be3b-643466b0d7e8,Sean Walker,CAR,,8480336,Sean Walker,exact,2026-11-19,2026-12-08
 ud:5265440d-784d-4bfb-9331-56291d6cc953,Sebastian Aho,CAR,,8478427,Sebastian Aho,exact,2026-11-19,2026-12-08
 ud:29e68754-8ffd-471e-8738-cf7d2577b349,Seth Jarvis,CAR,,8482093,Seth Jarvis,exact,2026-11-19,2026-12-08
 ud:dc891149-b8c5-47e7-ba34-1433c6029c54,Shayne Gostisbehere,CAR,,8476906,Shayne Gostisbehere,exact,2026-11-19,2026-12-08
@@ -297,12 +297,12 @@ ud:324788d5-f644-4ef1-9f85-db684b127a1f,Mika Zibanejad,NYR,,8476459,Mika Zibanej
 ud:0be26423-238f-4b0f-8422-e2731d2d2f12,Oliver Bjorkstrand,NYR,,8477416,Oliver Bjorkstrand,exact,2026-11-16,2026-11-16
 ud:a7108ce2-9e14-427c-9f87-fcd27d1b946a,Pavel Dorofeyev,NYR,,8481604,Pavel Dorofeyev,exact,2026-11-16,2026-12-03
 ud:b85f2ac6-4682-4061-800f-afbfc89fcf9c,Sean Durzi,NYR,,8480434,Sean Durzi,exact,2026-11-24,2026-12-08
-ud:a6067389-277b-43c3-a620-34baf9727c72,Tye Kartye,NYR,,8481789,Tye Kartye,exact,2026-11-22,2026-12-07
+ud:a6067389-277b-43c3-a620-34baf9727c72,Tye Kartye,NYR,,8481789,Tye Kartye,exact,2026-11-22,2026-12-08
 ud:44d524f6-e310-45ea-b3c2-cadeb7a20998,Vladimir Tarasenko,NYR,,8475765,Vladimir Tarasenko,exact,2026-12-07,2026-12-08
 ud:a983ed72-94c4-4422-8125-82d23cf58803,Vladislav Gavrikov,NYR,,8478882,Vladislav Gavrikov,exact,2026-11-22,2026-12-03
 ud:6941a69a-1436-4a28-b367-64012b044629,Will Cuylle,NYR,,8482157,Will Cuylle,exact,2026-11-22,2026-12-08
 ud:39d87ca4-815b-4a66-a5bd-37e7f4488334,Artem Zub,OTT,,8482245,Artem Zub,exact,2026-11-17,2026-12-06
-ud:5c14d7df-9b81-44e8-844c-2e8a585b35b9,Claude Giroux,OTT,,8473512,Claude Giroux,exact,2026-11-14,2026-12-06
+ud:5c14d7df-9b81-44e8-844c-2e8a585b35b9,Claude Giroux,OTT,,8473512,Claude Giroux,exact,2026-11-14,2026-12-08
 ud:0222a081-e079-4ebc-8ad7-5cc35d28ae2b,Drake Batherson,OTT,,8480208,Drake Batherson,exact,2026-11-14,2026-12-08
 ud:0c956a6f-d7ef-44ca-98ce-149cfa51cf77,Dylan Cozens,OTT,,8481528,Dylan Cozens,exact,2026-11-14,2026-12-08
 ud:7f0c330b-ede0-43e1-b67a-30882fe7eb99,Fabian Zetterlund,OTT,,8480188,Fabian Zetterlund,exact,2026-11-14,2026-12-08
@@ -317,7 +317,7 @@ ud:a11a7fab-837f-489d-83d9-00aab157367f,Stephen Halliday,OTT,,8483676,Stephen Ha
 ud:f01e172d-0ff9-492a-a0e2-346c17917670,Thomas Chabot,OTT,,8478469,Thomas Chabot,exact,2026-11-14,2026-12-08
 ud:4739e9c6-d6df-443d-831d-6fcee58b235d,Tim Stutzle,OTT,,8482116,Tim Stützle,exact,2026-11-14,2026-12-08
 ud:fd64a906-5a11-4c45-ad31-6cefd2bb7bfd,Cam York,PHI,,8481546,Cam York,exact,2026-11-14,2026-12-08
-ud:f746ad38-c12a-42f2-9d01-234035897c73,Christian Dvorak,PHI,,8477989,Christian Dvorak,exact,2026-11-14,2026-12-05
+ud:f746ad38-c12a-42f2-9d01-234035897c73,Christian Dvorak,PHI,,8477989,Christian Dvorak,exact,2026-11-14,2026-12-08
 ud:e7ab1cc3-cbb9-4b5a-8dc8-36c8e00cd391,Dan Vladar,PHI,G,8478435,Dan Vladar,exact,2026-11-15,2026-11-30
 ud:29a70fef-1c9b-446b-b22f-ce6a4ef9a393,Denver Barkey,PHI,,8484142,Denver Barkey,exact,2026-11-17,2026-11-27
 ud:f28f8a20-403c-423b-a7e1-60e569a4b5cb,Jamie Drysdale,PHI,,8482142,Jamie Drysdale,exact,2026-11-14,2026-11-30

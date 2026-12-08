@@ -125,7 +125,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 348316,Maxim Tsyplakov,CGY,F,8484958,Maxim Tsyplakov,exact,2026-11-17,2026-11-17
 218240,Mikael Backlund,CGY,F,8474150,Mikael Backlund,exact,2026-10-18,2026-12-08
 226754,Morgan Frost,CGY,F,8480028,Morgan Frost,exact,2026-10-17,2026-12-08
-305207,Ryan Strome,CGY,F,8476458,Ryan Strome,exact,2026-10-30,2026-12-03
+305207,Ryan Strome,CGY,F,8476458,Ryan Strome,exact,2026-10-30,2026-12-08
 348317,Simon Nemec,CGY,D,8483495,Simon Nemec,exact,2026-10-22,2026-12-05
 279639,Yan Kuznetsov,CGY,D,8482165,Yan Kuznetsov,exact,2026-11-25,2026-11-25
 218650,Yegor Sharangovich,CGY,F,8481068,Yegor Sharangovich,exact,2026-10-18,2026-12-03
@@ -181,11 +181,11 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 218700,Esa Lindell,DAL,D,8476902,Esa Lindell,exact,2026-10-17,2026-12-03
 218688,Jake Oettinger,DAL,G,8479979,Jake Oettinger,exact,2026-10-17,2026-12-05
 58486,Jamie Benn,DAL,F,8473994,Jamie Benn,exact,2026-11-05,2026-11-15
-218696,Jason Robertson,DAL,F,8480027,Jason Robertson,exact,2026-10-17,2026-12-05
+218696,Jason Robertson,DAL,F,8480027,Jason Robertson,exact,2026-10-17,2026-12-08
 64471,Joel Kiviranta,DAL,F,8481641,Joel Kiviranta,exact,2026-10-27,2026-10-27
 268497,Justin Hryckowian,DAL,F,8484829,Justin Hryckowian,exact,2026-10-17,2026-12-03
 270877,Lian Bichsel,DAL,D,8483425,Lian Bichsel,exact,2026-10-17,2026-11-07
-230680,Mikko Rantanen,DAL,F,8478420,Mikko Rantanen,exact,2026-10-17,2026-12-05
+230680,Mikko Rantanen,DAL,F,8478420,Mikko Rantanen,exact,2026-10-17,2026-12-08
 58482,Miro Heiskanen,DAL,D,8480036,Miro Heiskanen,exact,2026-10-19,2026-12-03
 269472,Oskar Back,DAL,F,8480840,Oskar Bäck,exact,2026-11-22,2026-12-05
 58673,Radek Faksa,DAL,F,8476889,Radek Faksa,exact,2026-11-17,2026-11-28
