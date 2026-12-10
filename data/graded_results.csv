@@ -9172,3 +9172,5 @@ game_date,nhl_game_id,nhl_id,category,player,team,opp,position,line,odds_type,ad
 2026-12-09,2026020498,8484801,sog,Macklin Celebrini,SJS,LAK,F,3.0,standard,False,True,3.5241,0.4558,0.3477,over,0.5673,2,1045,miss,miss,hit,2026-12-09T17:27:39.469803+00:00,baseline-2,17976538
 2026-12-09,2026020498,8484801,toi,Macklin Celebrini,SJS,LAK,F,22.0,standard,False,False,21.6872,0.4507,0.5493,under,0.5493,17.42,1045,hit,miss,hit,2026-12-09T10:59:54.171007+00:00,baseline-2,17936518
 2026-12-09,2026020498,8486103,sog,Ivar Stenberg,SJS,LAK,F,1.5,standard,True,True,1.7447,0.5072,0.4928,over,0.5072,3,1069,hit,hit,miss,2026-12-09T10:59:54.171007+00:00,baseline-2,17968449
+2026-12-09,2026020498,8482124,faceoffs,Quinton Byfield,LAK,SJS,F,12.5,standard,False,False,11.9061,0.4136,0.5864,under,0.5864,12,1279,hit,miss,hit,2026-12-09T10:59:54.171007+00:00,baseline-2,17936614
+2026-12-09,2026020498,8484801,faceoffs,Macklin Celebrini,SJS,LAK,F,8.0,standard,False,False,9.4466,0.5716,0.318,over,0.6425,11,1045,hit,hit,miss,2026-12-09T10:59:54.171007+00:00,baseline-2,17936613
