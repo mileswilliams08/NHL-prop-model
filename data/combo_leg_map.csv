@@ -1,5 +1,5 @@
 pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
-leg|Cutter Gauthier|ANA,Cutter Gauthier,ANA,,8483445,Cutter Gauthier,exact,2026-11-15,2026-12-10
+leg|Cutter Gauthier|ANA,Cutter Gauthier,ANA,,8483445,Cutter Gauthier,exact,2026-11-15,2026-12-12
 leg|Laurent Brossoit|ANA,Laurent Brossoit,ANA,G,8476316,Laurent Brossoit,exact,2026-11-25,2026-11-25
 leg|Lukas Dostal|ANA,Lukas Dostal,ANA,G,8480843,Lukas Dostal,exact,2026-11-28,2026-11-28
 leg|Ville Husso|ANA,Ville Husso,ANA,G,8478024,Ville Husso,exact,2026-11-15,2026-12-10
@@ -20,7 +20,7 @@ leg|Adam Fantilli|CBJ,Adam Fantilli,CBJ,,8484166,Adam Fantilli,exact,2026-12-05,
 leg|Cam Talbot|CBJ,Cam Talbot,CBJ,G,8475660,Cam Talbot,exact,2026-11-17,2026-11-30
 leg|Jet Greaves|CBJ,Jet Greaves,CBJ,G,8482982,Jet Greaves,exact,2026-11-14,2026-12-10
 leg|Kent Johnson|CBJ,Kent Johnson,CBJ,,8482660,Kent Johnson,exact,2026-11-30,2026-11-30
-leg|Zach Werenski|CBJ,Zach Werenski,CBJ,,8478460,Zach Werenski,exact,2026-11-14,2026-12-10
+leg|Zach Werenski|CBJ,Zach Werenski,CBJ,,8478460,Zach Werenski,exact,2026-11-14,2026-12-12
 leg|Devin Cooley|CGY,Devin Cooley,CGY,G,8482445,Devin Cooley,exact,2026-11-15,2026-12-01
 leg|Dustin Wolf|CGY,Dustin Wolf,CGY,G,8481692,Dustin Wolf,exact,2026-11-17,2026-12-10
 leg|Matt Coronato|CGY,Matt Coronato,CGY,,8482679,Matt Coronato,exact,2026-11-23,2026-11-23
@@ -39,23 +39,23 @@ leg|Martin Necas|COL,Martin Necas,COL,,8480039,Martin Necas,exact,2026-11-18,202
 leg|Scott Wedgewood|COL,Scott Wedgewood,COL,G,8475809,Scott Wedgewood,exact,2026-11-28,2026-12-03
 leg|Casey DeSmith|DAL,Casey DeSmith,DAL,G,8479193,Casey DeSmith,exact,2026-11-15,2026-12-03
 leg|Jake Oettinger|DAL,Jake Oettinger,DAL,G,8479979,Jake Oettinger,exact,2026-11-14,2026-12-09
-leg|Jason Robertson|DAL,Jason Robertson,DAL,,8480027,Jason Robertson,exact,2026-11-14,2026-12-09
+leg|Jason Robertson|DAL,Jason Robertson,DAL,,8480027,Jason Robertson,exact,2026-11-14,2026-12-12
 leg|Wyatt Johnston|DAL,Wyatt Johnston,DAL,,8482740,Wyatt Johnston,exact,2026-12-09,2026-12-09
-leg|Alex DeBrincat|DET,Alex DeBrincat,DET,,8479337,Alex DeBrincat,exact,2026-11-18,2026-12-09
+leg|Alex DeBrincat|DET,Alex DeBrincat,DET,,8479337,Alex DeBrincat,exact,2026-11-18,2026-12-12
 leg|Daniil Tarasov|DET,Daniil Tarasov,DET,G,8480193,Daniil Tarasov,exact,2026-11-14,2026-12-09
 leg|John Gibson|DET,John Gibson,DET,G,8476434,John Gibson,exact,2026-11-21,2026-12-05
 leg|Viktor Arvidsson|DET,Viktor Arvidsson,DET,,8478042,Viktor Arvidsson,exact,2026-11-18,2026-11-18
 leg|Connor McDavid|EDM,Connor McDavid,EDM,,8478402,Connor McDavid,exact,2026-11-28,2026-12-10
 leg|Devon Levi|EDM,Devon Levi,EDM,G,8482221,Devon Levi,exact,2026-11-14,2026-12-06
 leg|Evan Bouchard|EDM,Evan Bouchard,EDM,,8480803,Evan Bouchard,exact,2026-11-24,2026-11-24
-leg|Leon Draisaitl|EDM,Leon Draisaitl,EDM,,8477934,Leon Draisaitl,exact,2026-11-15,2026-12-10
+leg|Leon Draisaitl|EDM,Leon Draisaitl,EDM,,8477934,Leon Draisaitl,exact,2026-11-15,2026-12-12
 leg|Tristan Jarry|EDM,Tristan Jarry,EDM,G,8477465,Tristan Jarry,exact,2026-11-15,2026-12-10
 leg|Akira Schmid|FLA,Akira Schmid,FLA,G,8481033,Akira Schmid,exact,2026-11-15,2026-11-28
-leg|Brady Tkachuk|FLA,Brady Tkachuk,FLA,,8480801,Brady Tkachuk,exact,2026-11-14,2026-12-01
+leg|Brady Tkachuk|FLA,Brady Tkachuk,FLA,,8480801,Brady Tkachuk,exact,2026-11-14,2026-12-12
 leg|Jacob Markstrom|FLA,Jacob Markstrom,FLA,G,8474593,Jacob Markstrom,exact,2026-11-14,2026-12-10
 leg|Matthew Tkachuk|FLA,Matthew Tkachuk,FLA,,8479314,Matthew Tkachuk,exact,2026-12-05,2026-12-05
 leg|Adrian Kempe|LA,Adrian Kempe,LA,,8477960,Adrian Kempe,exact,2026-12-09,2026-12-09
-leg|Alex Laferriere|LA,Alex Laferriere,LA,,8482155,Alex Laferriere,exact,2026-11-14,2026-12-05
+leg|Alex Laferriere|LA,Alex Laferriere,LA,,8482155,Alex Laferriere,exact,2026-11-14,2026-12-12
 leg|Anton Forsberg|LA,Anton Forsberg,LA,G,8476341,Anton Forsberg,exact,2026-11-28,2026-11-28
 leg|Artemi Panarin|LA,Artemi Panarin,LA,,8478550,Artemi Panarin,exact,2026-11-23,2026-12-09
 leg|Darcy Kuemper|LA,Darcy Kuemper,LA,G,8475311,Darcy Kuemper,exact,2026-11-17,2026-12-09
@@ -63,7 +63,7 @@ leg|Filip Gustavsson|MIN,Filip Gustavsson,MIN,G,8479406,Filip Gustavsson,exact,2
 leg|Jesper Wallstedt|MIN,Jesper Wallstedt,MIN,G,8482661,Jesper Wallstedt,exact,2026-11-14,2026-12-03
 leg|Joel Eriksson Ek|MIN,Joel Eriksson Ek,MIN,,8478493,Joel Eriksson Ek,exact,2026-11-29,2026-11-29
 leg|Kirill Kaprizov|MIN,Kirill Kaprizov,MIN,,8478864,Kirill Kaprizov,exact,2026-11-25,2026-12-10
-leg|Matt Boldy|MIN,Matt Boldy,MIN,,8481557,Matt Boldy,exact,2026-11-14,2026-11-29
+leg|Matt Boldy|MIN,Matt Boldy,MIN,,8481557,Matt Boldy,exact,2026-11-14,2026-12-12
 leg|Cole Caufield|MTL,Cole Caufield,MTL,,8481540,Cole Caufield,exact,2026-11-14,2026-11-25
 leg|Dylan Larkin|MTL,Dylan Larkin,MTL,,8477946,Dylan Larkin,exact,2026-12-02,2026-12-02
 leg|Jacob Fowler|MTL,Jacob Fowler,MTL,G,8484170,Jacob Fowler,exact,2026-11-16,2026-12-10
@@ -72,7 +72,7 @@ leg|Nick Suzuki|MTL,Nick Suzuki,MTL,,8480018,Nick Suzuki,exact,2026-12-05,2026-1
 leg|Connor Hellebuyck|NJ,Connor Hellebuyck,NJ,G,8476945,Connor Hellebuyck,exact,2026-11-14,2026-12-09
 leg|Jack Hughes|NJ,Jack Hughes,NJ,,8481559,Jack Hughes,exact,2026-11-14,2026-12-09
 leg|Timo Meier|NJ,Timo Meier,NJ,,8478414,Timo Meier,exact,2026-11-14,2026-12-09
-leg|Filip Forsberg|NSH,Filip Forsberg,NSH,,8476887,Filip Forsberg,exact,2026-11-15,2026-12-05
+leg|Filip Forsberg|NSH,Filip Forsberg,NSH,,8476887,Filip Forsberg,exact,2026-11-15,2026-12-12
 leg|Justus Annunen|NSH,Justus Annunen,NSH,G,8481020,Justus Annunen,exact,2026-11-28,2026-11-28
 leg|Juuse Saros|NSH,Juuse Saros,NSH,G,8477424,Juuse Saros,exact,2026-12-03,2026-12-03
 leg|Steven Stamkos|NSH,Steven Stamkos,NSH,,8474564,Steven Stamkos,exact,2026-11-25,2026-11-25
@@ -101,7 +101,7 @@ leg|Erik Karlsson|PIT,Erik Karlsson,PIT,,8474578,Erik Karlsson,exact,2026-11-30,
 leg|Rickard Rakell|PIT,Rickard Rakell,PIT,,8476483,Rickard Rakell,exact,2026-12-02,2026-12-05
 leg|Sergei Murashov|PIT,Sergei Murashov,PIT,G,8483703,Sergei Murashov,exact,2026-11-14,2026-12-06
 leg|Sidney Crosby|PIT,Sidney Crosby,PIT,,8471675,Sidney Crosby,exact,2026-11-25,2026-11-25
-leg|Bobby McMann|SEA,Bobby McMann,SEA,,8482259,Bobby McMann,exact,2026-11-23,2026-11-25
+leg|Bobby McMann|SEA,Bobby McMann,SEA,,8482259,Bobby McMann,exact,2026-11-23,2026-12-12
 leg|Joey Daccord|SEA,Joey Daccord,SEA,G,8478916,Joey Daccord,exact,2026-11-28,2026-12-10
 leg|Nikke Kokko|SEA,Nikke Kokko,SEA,G,8483668,Nikke Kokko,exact,2026-12-03,2026-12-03
 leg|Alex Nedeljkovic|SJ,Alex Nedeljkovic,SJ,G,8477968,Alex Nedeljkovic,exact,2026-11-25,2026-12-03
@@ -116,7 +116,7 @@ leg|Andrei Vasilevskiy|TB,Andrei Vasilevskiy,TB,G,8476883,Andrei Vasilevskiy,exa
 leg|Brandon Hagel|TB,Brandon Hagel,TB,,8479542,Brandon Hagel,exact,2026-11-25,2026-11-25
 leg|Nikita Kucherov|TB,Nikita Kucherov,TB,,8476453,Nikita Kucherov,exact,2026-11-19,2026-12-05
 leg|Anthony Stolarz|TOR,Anthony Stolarz,TOR,G,8476932,Anthony Stolarz,exact,2026-11-14,2026-12-05
-leg|Auston Matthews|TOR,Auston Matthews,TOR,,8479318,Auston Matthews,exact,2026-11-19,2026-12-09
+leg|Auston Matthews|TOR,Auston Matthews,TOR,,8479318,Auston Matthews,exact,2026-11-19,2026-12-12
 leg|Darren Raddysh|TOR,Darren Raddysh,TOR,,8478178,Darren Raddysh,exact,2026-12-05,2026-12-05
 leg|John Tavares|TOR,John Tavares,TOR,,8475166,John Tavares,exact,2026-11-23,2026-11-23
 leg|Sergei Bobrovsky|TOR,Sergei Bobrovsky,TOR,G,8475683,Sergei Bobrovsky,exact,2026-11-17,2026-12-09
@@ -134,7 +134,7 @@ leg|Kevin Lankinen|VAN,Kevin Lankinen,VAN,G,8480947,Kevin Lankinen,exact,2026-12
 leg|Leevi Meriläinen|VAN,Leevi Meriläinen,VAN,G,8482447,Leevi Meriläinen,exact,2026-11-21,2026-11-25
 leg|Adin Hill|VGK,Adin Hill,VGK,G,8478499,Adin Hill,exact,2026-11-17,2026-12-03
 leg|Carter Hart|VGK,Carter Hart,VGK,G,8479394,Carter Hart,exact,2026-11-21,2026-12-10
-leg|Jack Eichel|VGK,Jack Eichel,VGK,,8478403,Jack Eichel,exact,2026-12-01,2026-12-05
+leg|Jack Eichel|VGK,Jack Eichel,VGK,,8478403,Jack Eichel,exact,2026-12-01,2026-12-12
 leg|Tomas Hertl|VGK,Tomas Hertl,VGK,,8476881,Tomas Hertl,exact,2026-11-24,2026-11-24
 leg|Trevor Connelly|VGK,Trevor Connelly,VGK,,8484803,Trevor Connelly,exact,2026-11-24,2026-11-24
 leg|Cole Perfetti|WPG,Cole Perfetti,WPG,,8482149,Cole Perfetti,exact,2026-11-30,2026-11-30
