@@ -9872,3 +9872,5 @@ game_date,nhl_game_id,nhl_id,category,player,team,opp,position,line,odds_type,ad
 2026-12-12,2026020526,8482874,hits,Jacob Melanson,SEA,NSH,F,5.5,standard,False,False,3.9566,0.2447,0.7553,under,0.7553,5,735,hit,miss,hit,2026-12-12T07:44:30.897410+00:00,baseline-2,18073631
 2026-12-12,2026020526,8483524,sog,Shane Wright,NSH,SEA,F,1.5,standard,True,True,1.3737,0.3929,0.6071,under,0.6071,2,934,miss,hit,miss,2026-12-12T07:44:30.897410+00:00,baseline-2,18072188
 2026-12-12,2026020526,8483570,blocks,Ben Meyers,SEA,NSH,F,0.5,standard,False,False,0.5173,0.3959,0.6041,under,0.6041,0,699,hit,miss,hit,2026-12-12T07:44:30.897410+00:00,baseline-2,18073642
+2026-12-12,2026020526,8480835,faceoffs,Jack Drury,NSH,SEA,F,7.5,standard,False,False,7.5659,0.4731,0.5269,under,0.5269,10,891,miss,hit,miss,2026-12-12T07:44:30.897410+00:00,baseline-2,18073619
+2026-12-12,2026020526,8482665,faceoffs,Matty Beniers,SEA,NSH,F,7.5,standard,False,False,7.3118,0.4408,0.5592,under,0.5592,4,1308,hit,miss,hit,2026-12-12T07:44:30.897410+00:00,baseline-2,18073618
