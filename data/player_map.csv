@@ -294,7 +294,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 218313,Marcus Foligno,MIN,F,8475220,Marcus Foligno,exact,2026-11-14,2026-12-15
 218697,Matt Boldy,MIN,F,8481557,Matt Boldy,exact,2026-10-18,2026-12-15
 348665,Maxim Shabanov,MIN,F,8485702,Maxim Shabanov,exact,2026-11-06,2026-12-12
-304792,Michael McCarron,MIN,F,8477446,Michael McCarron,exact,2026-10-20,2026-12-03
+304792,Michael McCarron,MIN,F,8477446,Michael McCarron,exact,2026-10-20,2026-12-15
 305141,Nick Foligno,MIN,F,8473422,Nick Foligno,exact,2026-11-25,2026-12-03
 348314,Olli Maatta,MIN,D,8476874,Olli Maatta,exact,2026-10-29,2026-11-12
 286557,Quinn Hughes,MIN,D,8480800,Quinn Hughes,exact,2026-10-18,2026-12-15
@@ -586,7 +586,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 348172,Colton Sissons,TOR,F,8476925,Colton Sissons,exact,2026-10-17,2026-12-15
 267668,Dakota Joshua,TOR,F,8478057,Dakota Joshua,exact,2026-11-09,2026-12-05
 348173,Darren Raddysh,TOR,D,8478178,Darren Raddysh,exact,2026-10-17,2026-12-15
-269199,Easton Cowan,TOR,F,8484158,Easton Cowan,exact,2026-10-17,2026-12-12
+269199,Easton Cowan,TOR,F,8484158,Easton Cowan,exact,2026-10-17,2026-12-15
 348174,Gavin McKenna,TOR,F,8486067,Gavin McKenna,exact,2026-10-17,2026-12-13
 348175,Jack Roslovic,TOR,F,8478458,Jack Roslovic,exact,2026-10-22,2026-12-15
 218303,Jake McCabe,TOR,D,8476931,Jake McCabe,exact,2026-10-31,2026-12-03
