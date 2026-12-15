@@ -554,7 +554,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 268039,Pius Suter,STL,F,8480459,Pius Suter,exact,2026-11-25,2026-11-25
 58601,Robert Thomas,STL,F,8480023,Robert Thomas,exact,2026-10-17,2026-12-15
 346304,Ross Johnston,STL,F,8477527,Ross Johnston,exact,2026-11-05,2026-12-15
-218435,Andrei Vasilevskiy,TB,G,8476883,Andrei Vasilevskiy,exact,2026-10-20,2026-12-10
+218435,Andrei Vasilevskiy,TB,G,8476883,Andrei Vasilevskiy,exact,2026-10-20,2026-12-15
 218705,Anthony Cirelli,TB,F,8478519,Anthony Cirelli,exact,2026-10-17,2026-12-05
 218695,Brandon Hagel,TB,F,8479542,Brandon Hagel,exact,2026-10-17,2026-11-28
 57951,Brayden Point,TB,F,8478010,Brayden Point,exact,2026-10-17,2026-12-10
@@ -564,7 +564,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 184433,Emil Lilleberg,TB,D,8482929,Emil Lilleberg,exact,2026-10-29,2026-12-02
 218686,Erik Cernak,TB,D,8478416,Erik Cernak,exact,2026-10-23,2026-11-25
 236549,Gage Goncalves,TB,F,8482201,Gage Goncalves,exact,2026-11-22,2026-12-13
-348299,Ilya Mikheyev,TB,F,8481624,Ilya Mikheyev,exact,2026-10-23,2026-12-13
+348299,Ilya Mikheyev,TB,F,8481624,Ilya Mikheyev,exact,2026-10-23,2026-12-15
 219290,J.J. Moser,TB,D,8482655,J.J. Moser,exact,2026-11-05,2026-12-15
 215854,Jake Guentzel,TB,F,8477404,Jake Guentzel,exact,2026-10-17,2026-12-15
 280321,Jakob Pelletier,TB,F,8481592,Jakob Pelletier,exact,2026-12-10,2026-12-10
@@ -699,7 +699,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 219643,Jakob Chychrun,WSH,D,8479345,Jakob Chychrun,exact,2026-10-17,2026-11-28
 347843,Jordan Kyrou,WSH,F,8479385,Jordan Kyrou,exact,2026-10-20,2026-11-17
 352846,Justin Holl,WSH,D,8475718,Justin Holl,exact,2026-11-25,2026-11-28
-218587,Logan Thompson,WSH,G,8480313,Logan Thompson,exact,2026-10-20,2026-12-10
+218587,Logan Thompson,WSH,G,8480313,Logan Thompson,exact,2026-10-20,2026-12-15
 64204,Martin Fehervary,WSH,D,8480796,Martin Fehérváry,exact,2026-11-12,2026-12-03
 233394,Matt Roy,WSH,D,8478911,Matt Roy,exact,2026-10-20,2026-12-01
 218574,Pierre-Luc Dubois,WSH,F,8479400,Pierre-Luc Dubois,exact,2026-10-28,2026-12-12

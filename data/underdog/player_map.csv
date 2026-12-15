@@ -21,7 +21,7 @@ ud:3b71da71-5960-444e-ac5f-2de51d094da3,Troy Terry,ANA,,8478873,Troy Terry,exact
 ud:7d131118-9fee-4bf1-9e14-62dc3ff86cd9,Ville Husso,ANA,G,8478024,Ville Husso,exact,2026-11-15,2026-12-10
 ud:ffeab8e6-157b-4b4e-be6c-eda11e179803,Casey Mittelstadt,BOS,,8479999,Casey Mittelstadt,exact,2026-11-14,2026-12-15
 ud:dab856e1-b142-4435-a83f-87c11ae9f86a,Charlie McAvoy,BOS,,8479325,Charlie McAvoy,exact,2026-11-14,2026-12-15
-ud:50ca6616-6d42-4bea-a172-ea46c9d8fd68,Connor Clifton,BOS,,8477365,Connor Clifton,exact,2026-12-08,2026-12-13
+ud:50ca6616-6d42-4bea-a172-ea46c9d8fd68,Connor Clifton,BOS,,8477365,Connor Clifton,exact,2026-12-08,2026-12-15
 ud:5093cdf9-73ee-484f-91cb-3aaea2f75fb9,David Pastrnak,BOS,,8477956,David Pastrnak,exact,2026-11-14,2026-12-08
 ud:52f130af-e1e4-44af-83ec-146ea3b877d7,Elias Lindholm,BOS,,8477496,Elias Lindholm,exact,2026-11-14,2026-11-29
 ud:b3f2fd6d-c2a4-44af-9709-a7507983747b,Fraser Minten,BOS,,8483489,Fraser Minten,exact,2026-11-14,2026-12-15
@@ -283,7 +283,7 @@ ud:9b771641-40bc-49ad-9944-e67f464120e5,Ross Colton,NSH,,8479525,Ross Colton,exa
 ud:5c44afcb-52fe-4c3b-a104-5b5cddf9d557,Ryan O'Reilly,NSH,,8475158,Ryan O'Reilly,exact,2026-11-15,2026-12-15
 ud:6f25e655-54bc-4aa8-8fe5-f627681fa0f9,Shane Wright,NSH,,8483524,Shane Wright,exact,2026-11-15,2026-12-15
 ud:cacd007c-ab7b-4212-aa07-b0bbebf835db,Steven Stamkos,NSH,,8474564,Steven Stamkos,exact,2026-11-15,2026-12-15
-ud:24774c81-d259-4485-8bb6-e5d2ae049f60,Adam Pelech,NYI,,8476917,Adam Pelech,exact,2026-11-17,2026-12-11
+ud:24774c81-d259-4485-8bb6-e5d2ae049f60,Adam Pelech,NYI,,8476917,Adam Pelech,exact,2026-11-17,2026-12-15
 ud:3e362505-69a3-42d4-94b0-a3d31d3abfdd,Anthony Duclair,NYI,,8477407,Anthony Duclair,exact,2026-11-14,2026-11-25
 ud:951cd77c-a2e6-4353-ac20-1deffda88f3e,Ben Hutton,NYI,,8477018,Ben Hutton,exact,2026-12-01,2026-12-01
 ud:c46e3b46-399f-48fa-8503-7bf1c1bb90ca,Bo Horvat,NYI,,8477500,Bo Horvat,exact,2026-11-14,2026-12-15
@@ -470,7 +470,7 @@ ud:132a2e42-3e9b-4f6d-beda-089df879f758,MacKenzie Weegar,UTA,,8477346,MacKenzie 
 ud:ac862f43-2775-468b-b21a-2827e63c0480,Michael Carcone,UTA,,8479619,Michael Carcone,exact,2026-11-14,2026-11-21
 ud:b194a4f1-1751-43fc-94aa-76f54987e003,Mikhail Sergachev,UTA,,8479410,Mikhail Sergachev,exact,2026-11-14,2026-11-30
 ud:8e490d7c-031c-44ba-aebc-a0cb1bd85cee,Nick Schmaltz,UTA,,8477951,Nick Schmaltz,exact,2026-12-12,2026-12-15
-ud:56e22044-6b25-4ede-95c4-cece76a61d75,Sebastian Cossa,UTA,G,8482657,Sebastian Cossa,exact,2026-11-18,2026-12-03
+ud:56e22044-6b25-4ede-95c4-cece76a61d75,Sebastian Cossa,UTA,G,8482657,Sebastian Cossa,exact,2026-11-18,2026-12-15
 ud:be33e229-b055-48f1-bf3c-729c02597909,Vincent Trocheck,UTA,,8476389,Vincent Trocheck,exact,2026-11-14,2026-12-15
 ud:bc4c79b6-b4fb-476d-9b31-73ef4a87be49,Zac Jones,UTA,,8481708,Zac Jones,exact,2026-11-30,2026-12-02
 ud:86eff8b4-c7f6-41b8-aa7a-1d03c39c9c24,Brock Boeser,VAN,,8478444,Brock Boeser,exact,2026-11-15,2026-12-14
@@ -533,12 +533,12 @@ ud:ba1833df-315d-4473-be3e-f99af9b4bcf0,Dylan Strome,WSH,,8478440,Dylan Strome,e
 ud:cba8b2cc-f35e-4b61-92ba-b103b675336e,Ilya Protas,WSH,,8484999,Ilya Protas,exact,2026-12-05,2026-12-05
 ud:f0d7c94b-1fc5-469d-9148-153b271cdfb3,Jakob Chychrun,WSH,,8479345,Jakob Chychrun,exact,2026-11-14,2026-11-28
 ud:801cb1ee-cc55-44f1-8aff-bd7aa4b1b9f4,Jordan Kyrou,WSH,,8479385,Jordan Kyrou,exact,2026-11-14,2026-11-21
-ud:eeabc9e9-d626-41be-8d5a-68cf7697192a,Logan Thompson,WSH,G,8480313,Logan Thompson,exact,2026-11-19,2026-12-10
+ud:eeabc9e9-d626-41be-8d5a-68cf7697192a,Logan Thompson,WSH,G,8480313,Logan Thompson,exact,2026-11-19,2026-12-15
 ud:3fe68853-5496-408a-8ade-95716c21b441,Martin Fehervary,WSH,,8480796,Martin Fehérváry,exact,2026-11-14,2026-12-15
-ud:7d1b4255-54c5-4778-8a0a-143adc5661ce,Matt Roy,WSH,,8478911,Matt Roy,exact,2026-11-14,2026-12-12
+ud:7d1b4255-54c5-4778-8a0a-143adc5661ce,Matt Roy,WSH,,8478911,Matt Roy,exact,2026-11-14,2026-12-15
 ud:6029f2aa-29a0-4b12-b917-ed93688f04ba,Pierre-Luc Dubois,WSH,,8479400,Pierre-Luc Dubois,exact,2026-11-14,2026-12-15
 ud:456a6856-f772-4bdd-9a72-4085370df6c3,Rasmus Sandin,WSH,,8480873,Rasmus Sandin,exact,2026-12-12,2026-12-12
 ud:975ba52f-5e34-4ac5-a7ff-376165bcff11,Ryan Leonard,WSH,,8484186,Ryan Leonard,exact,2026-11-14,2026-12-15
 ud:11a82bba-d559-48b4-af17-a68bad689518,Timothy Liljegren,WSH,,8480043,Timothy Liljegren,exact,2026-11-14,2026-11-17
 ud:36a571ed-e59c-497f-a483-cb27b6051d14,Tom Wilson,WSH,,8476880,Tom Wilson,exact,2026-11-14,2026-12-15
-ud:957ce956-c7bb-445d-870d-9ad1e1884054,Vincent Desharnais,WSH,,8479576,Vincent Desharnais,exact,2026-12-12,2026-12-12
+ud:957ce956-c7bb-445d-870d-9ad1e1884054,Vincent Desharnais,WSH,,8479576,Vincent Desharnais,exact,2026-12-12,2026-12-15
