@@ -69,7 +69,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 268825,Tyson Kozak,BUF,F,8482896,Tyson Kozak,exact,2026-10-24,2026-11-21
 218332,Ukko-Pekka Luukkonen,BUF,G,8480045,Ukko-Pekka Luukkonen,exact,2026-10-17,2026-12-15
 180709,Zach Benson,BUF,F,8484145,Zach Benson,exact,2026-10-21,2026-12-12
-218693,Andrei Svechnikov,CAR,F,8480830,Andrei Svechnikov,exact,2026-10-17,2026-12-15
+218693,Andrei Svechnikov,CAR,F,8480830,Andrei Svechnikov,exact,2026-10-17,2026-12-16
 273387,Bradly Nadeau,CAR,F,8484203,Bradly Nadeau,exact,2026-10-18,2026-10-20
 269552,Brandon Bussi,CAR,G,8483548,Brandon Bussi,exact,2026-10-18,2026-12-11
 237785,Eric Robinson,CAR,F,8480762,Eric Robinson,exact,2026-10-24,2026-12-13
@@ -196,7 +196,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 347280,Trey Taylor,DAL,D,8485468,Trey Taylor,exact,2026-11-22,2026-11-25
 305576,Tyler Myers,DAL,D,8474574,Tyler Myers,exact,2026-10-27,2026-12-03
 58488,Tyler Seguin,DAL,F,8475794,Tyler Seguin,exact,2026-10-20,2026-12-15
-124195,Wyatt Johnston,DAL,F,8482740,Wyatt Johnston,exact,2026-10-17,2026-12-15
+124195,Wyatt Johnston,DAL,F,8482740,Wyatt Johnston,exact,2026-10-17,2026-12-16
 171511,Alex DeBrincat,DET,F,8479337,Alex DeBrincat,exact,2026-10-17,2026-12-15
 352964,Andreas Englund,DET,D,8477971,Andreas Englund,exact,2026-11-27,2026-12-03
 87159,Andrew Copp,DET,F,8477429,Andrew Copp,exact,2026-10-17,2026-12-15
@@ -605,7 +605,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 215510,Barrett Hayton,UTA,F,8480849,Barrett Hayton,exact,2026-10-17,2026-12-15
 218280,Clayton Keller,UTA,F,8479343,Clayton Keller,exact,2026-10-17,2026-12-15
 272317,Dmitri Simashev,UTA,D,8484386,Dmitri Simashev,exact,2026-11-23,2026-12-14
-218263,Dylan Guenther,UTA,F,8482699,Dylan Guenther,exact,2026-10-27,2026-12-15
+218263,Dylan Guenther,UTA,F,8482699,Dylan Guenther,exact,2026-10-27,2026-12-16
 218308,Jack McBain,UTA,F,8480855,Jack McBain,exact,2026-10-17,2026-12-15
 272319,John Marino,UTA,D,8478507,John Marino,exact,2026-10-19,2026-10-19
 268546,Kailer Yamamoto,UTA,F,8479977,Kailer Yamamoto,exact,2026-10-27,2026-11-28
@@ -643,7 +643,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 283014,Nikita Tolopilo,VAN,G,8484268,Nikita Tolopilo,exact,2026-11-16,2026-11-22
 348179,Paul Cotter,VAN,F,8481032,Paul Cotter,exact,2026-10-17,2026-12-12
 276194,Tom Willander,VAN,D,8484240,Tom Willander,exact,2026-10-20,2026-12-12
-218622,Adin Hill,VGK,G,8478499,Adin Hill,exact,2026-10-22,2026-12-08
+218622,Adin Hill,VGK,G,8478499,Adin Hill,exact,2026-10-22,2026-12-16
 218581,Brayden McNabb,VGK,D,8475188,Brayden McNabb,exact,2026-10-22,2026-12-03
 87700,Brett Howden,VGK,F,8479353,Brett Howden,exact,2026-10-17,2026-12-05
 311689,Carter Hart,VGK,G,8479394,Carter Hart,exact,2026-10-20,2026-12-16
