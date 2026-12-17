@@ -230,7 +230,8 @@ def main():
         if not state:
             sk, gm, gk = model.load_history(cfg)
             _, _, walker = model.walk(sk, gm, cfg["model"], gk=gk, collect=False)
-            state.update(sk=sk, gm=gm, walker=walker, tier_of=tiers.team_tiers(sk), hist_through=str(sk["date"].max()))
+            state.update(sk=sk, gm=gm, walker=walker, tier_of=tiers.team_tiers(sk), hist_through=str(sk["date"].max()),
+                         hits_l10=last10_hits(sk))
         return state
 
     run_book(BOOKS["prizepicks"], cfg, now, shared)
@@ -241,6 +242,14 @@ def main():
         except Exception as e:   # a second book must never break the first
             print(f"Underdog run failed (PrizePicks unaffected): {e!r}")
     return 0
+
+
+def last10_hits(sk):
+    """{nhl player id: average hits over his last 10 games played} (needs 5+ games). Drives the hits caution
+    flag: an Under whose line is below this average hit only 52% (Oct 17 - Dec 15 graded picks) vs 60%."""
+    h = sk[sk.toi_sec > 0].sort_values(["player_id", "date", "game_id"]).groupby("player_id").tail(10)
+    g = h.groupby("player_id").hits.agg(["mean", "size"])
+    return {int(pid): round(float(r["mean"]), 2) for pid, r in g.iterrows() if r["size"] >= 5}
 
 
 def run_book(book, cfg, now, shared):
@@ -336,6 +345,10 @@ def run_book(book, cfg, now, shared):
         t = tier_of.get(int(nhl_id)) if nhl_id and r["category"] != "saves" else None
         if t:   # rotation tier: rank in his team's ice-time order (see tiers.py)
             pick.update(tier=t["tier"], tier_rank=f"{t['pos']}{t['rank']}", recent_toi=t["toi"])
+        if r["category"] == "hits" and nhl_id:
+            l10 = st["hits_l10"].get(int(nhl_id))
+            if l10 is not None:
+                pick["hits_l10"] = l10   # Props / Results flag an Under when this is above the line
         pick["skip_reason"] = reason
         reasons[reason or "modeled"] += 1
         picks.append(pick)

@@ -135,10 +135,33 @@ def tier_info(d, gid, pid, cat):
     return (_TIER_CACHE["tier"](rk[0], int(rk[1:])), rk) if rk else ("", "")
 
 
+_L10 = {}
+
+
+def hits_l10(gid, pid):
+    """Pre-game average hits over the player's previous 10 games (5+ needed), for the hits caution flag."""
+    if "map" not in _L10:
+        sk = pd.read_csv(os.path.join("data", "history", "skater_games.csv"),
+                         usecols=["game_id", "date", "player_id", "toi_sec", "hits"])
+        sk = sk[sk.toi_sec > 0].sort_values(["player_id", "date", "game_id"])
+        sk["l10"] = sk.groupby("player_id").hits.transform(lambda x: x.shift(1).rolling(10, min_periods=5).mean())
+        sk = sk.dropna(subset=["l10"])
+        _L10["map"] = {(str(g), str(p)): round(float(v), 2) for g, p, v in zip(sk.game_id, sk.player_id, sk.l10)}
+    try:
+        return _L10["map"].get((str(int(float(gid))), str(int(float(pid)))))
+    except (TypeError, ValueError):
+        return None
+
+
 def tier_fields(d, gid, pid, cat):
     """{"tr": tier, "rk": rank} for a results row (Tier filter / rank breakdown on the Results page)."""
     t, r = tier_info(d, gid, pid, cat)
-    return {"tr": t, "rk": r}
+    out = {"tr": t, "rk": r}
+    if cat == "hits":
+        l10 = hits_l10(gid, pid)
+        if l10 is not None:
+            out["l10"] = l10
+    return out
 
 
 def tier_for(d, gid, pid, cat):

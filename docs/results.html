@@ -227,6 +227,24 @@ function render(data) {
     <div id="exp-out"></div>
     </div>
 
+    <div class="exp-sec">
+    <h2>Hits caution flag</h2>
+    <div class="caveat">A hits <b>Under</b> is flagged when the player's average over his previous 10 games is already above the line
+      (the ⚠ L10 tag on the Props page). The rule was chosen on the Oct 17 – Dec 15 picks, so those flatter it; only picks
+      from Dec 17 on are a fair test.</div>
+    <div class="show">Show: <select id="flag-date">${DATE_OPTS}</select></div>
+    <div id="flag-out"></div>
+    </div>
+
+    <div class="exp-sec">
+    <h2>Player lookup</h2>
+    <div class="show">Player: <input id="pl-name" list="pl-list" placeholder="Start typing a name" style="width:220px">
+      <datalist id="pl-list">${[...new Set(all.map(p => p.pl))].sort().map(n => `<option value="${esc(n)}">`).join("")}</datalist>
+      <select id="pl-date">${DATE_OPTS}</select></div>
+    <div id="pl-out"><div class="empty">Type a player's name to see his record by prop.</div></div>
+    <div class="caveat">Small samples: with 10–40 picks a player's hit rate can swing 15+ points either way by chance alone.</div>
+    </div>
+
     <h2>By model confidence (calibration check)</h2>
     <div class="caveat">If the model is well-calibrated, its 60-65% bucket should hit close to 60-65% of the time — not more, not less.
       Don't recalibrate before ~100+ picks per prop.</div>
@@ -329,6 +347,48 @@ function render(data) {
     }
     document.getElementById("exp-out").innerHTML = h + `</tbody></table></div>`;
   };
+
+  const drawFlag = () => {
+    const v = (document.getElementById("flag-date") || {}).value || "__all__";
+    const u = all.filter(p => p.c === "hits" && p.s === "under" && p.l10 != null && inDate(p.d, v, latest));
+    const out = document.getElementById("flag-out");
+    if (!u.length) { out.innerHTML = `<div class="empty">No graded hits Unders for this selection.</div>`; return; }
+    const row = (label, rs) => {
+      const f = summarize(rs.filter(p => p.l10 > p.l).map(p => p.x)), n = summarize(rs.filter(p => p.l10 <= p.l).map(p => p.x));
+      return `<tr><td>${label}</td><td class="num">${f.n}</td><td class="num">${pct(f.rate)}</td><td class="num">${n.n}</td><td class="num">${pct(n.rate)}</td></tr>`;
+    };
+    const pr = p => p.pr ?? p.p;   // probability tiers always use the raw model %
+    out.innerHTML = `<div class="table-wrap"><table><thead><tr><th>Hits Unders</th><th class="num">Flagged N</th><th class="num">Flagged hit rate</th>
+        <th class="num">Not flagged N</th><th class="num">Not flagged hit rate</th></tr></thead><tbody>
+      ${row("All", u)}${row("Raw 60%+", u.filter(p => pr(p) >= .6))}${row("Raw 65%+", u.filter(p => pr(p) >= .65))}${row("Raw 70%+", u.filter(p => pr(p) >= .7))}
+      ${row("<b>Since Dec 17 (fair test)</b>", u.filter(p => p.d >= "2026-12-17"))}</tbody></table></div>`;
+  };
+
+  const drawPlayer = () => {
+    const name = (document.getElementById("pl-name") || {}).value || "", v = (document.getElementById("pl-date") || {}).value || "__all__";
+    const out = document.getElementById("pl-out");
+    const rows = all.filter(p => p.pl === name && inDate(p.d, v, latest));
+    if (!name) { out.innerHTML = `<div class="empty">Type a player's name to see his record by prop.</div>`; return; }
+    if (!rows.length) { out.innerHTML = `<div class="empty">No graded picks for "${esc(name)}"${v === "__all__" ? "" : " in this date range"}.</div>`; return; }
+    const avg = (rs, f) => rs.length ? (rs.reduce((a, p) => a + (+p[f] || 0), 0) / rs.length).toFixed(2) : "—";
+    let h = `<div class="table-wrap"><table><thead><tr><th>Prop</th><th class="num">Picks</th><th class="num">Hit rate</th><th class="num">Over N</th>
+      <th class="num">Over hit</th><th class="num">Under N</th><th class="num">Under hit</th><th class="num">Avg line</th><th class="num">Avg projection</th>
+      <th class="num">Avg actual</th></tr></thead><tbody>`;
+    for (const c of [...new Set(rows.map(p => p.c))]) {
+      const r = rows.filter(p => p.c === c), t = summarize(r.map(p => p.x));
+      const o = summarize(r.filter(p => p.s === "over").map(p => p.x)), un = summarize(r.filter(p => p.s === "under").map(p => p.x));
+      h += `<tr><td>${esc(L(c))}</td><td class="num">${t.n + t.pushes}</td><td class="num">${pct(t.rate)}</td><td class="num">${o.n}</td>
+        <td class="num">${pct(o.rate)}</td><td class="num">${un.n}</td><td class="num">${pct(un.rate)}</td><td class="num">${avg(r, "l")}</td>
+        <td class="num">${avg(r, "m")}</td><td class="num">${avg(r, "a")}</td></tr>`;
+    }
+    h += `</tbody></table></div><div class="table-wrap"><table><thead><tr><th>Date</th><th>Prop</th><th class="num">Line</th><th>Side</th>
+      <th class="num">Model %</th><th class="num">Projection</th><th class="num">Actual</th><th></th></tr></thead><tbody>`;
+    for (const p of rows.slice().sort((a, b) => b.d.localeCompare(a.d)).slice(0, 40))
+      h += `<tr><td>${p.d}</td><td>${esc(L(p.c))}</td><td class="num">${p.l}</td><td class="${p.s}">${p.s}</td><td class="num">${pct(p.p)}</td>
+        <td class="num">${p.m}</td><td class="num">${p.a}</td><td>${tag(p.x)}</td></tr>`;
+    out.innerHTML = h + `</tbody></table></div>`;
+  };
+  ["input", "change"].forEach(ev => document.getElementById("pl-name").addEventListener(ev, drawPlayer));
 
   const drawCal = () => {
     const rows = filt("cal", head);
@@ -534,7 +594,7 @@ function render(data) {
   ["cl-date", "cl-prop", "cl-grp"].forEach(id => document.getElementById(id).addEventListener("change", drawClosing));
   drawClosing();
 
-  const sections = {ov: drawOverall, side: drawSide, mk: drawMarket, exp: drawExp, cal: drawCal, rec: drawRecent};
+  const sections = {ov: drawOverall, side: drawSide, mk: drawMarket, exp: drawExp, flag: drawFlag, pl: drawPlayer, cal: drawCal, rec: drawRecent};
   for (const [id, fn] of Object.entries(sections)) {
     content.querySelectorAll(`[id^="${id}-"]`).forEach(el => el.tagName === "SELECT" && el.addEventListener("change", fn));
     fn();
@@ -589,7 +649,7 @@ function redraw() {
   if (lg) {
     // LightGBM's own pick on each line it priced, in the same shape as a graded pick
     picks = CHB[BOOK].rows(DATA).map(r => ({d: r.d, pl: r.pl, tm: r.tm, op: "", c: r.c, l: r.l, m: r.sm, s: r.ss,
-      p: r.sp, pr: r.spr, a: r.a, x: r.sx, ox: r.ox, ux: r.ux, hd: 0, adj: 0, v: r.v, tr: r.tr, rk: r.rk}));
+      p: r.sp, pr: r.spr, a: r.a, x: r.sx, ox: r.ox, ux: r.ux, hd: 0, adj: 0, v: r.v, tr: r.tr, rk: r.rk, l10: r.l10}));
     note = `<b>${CHB[BOOK].name}:</b> the challenger's own picks, graded on the official model's PrizePicks lines.` +
       (picks.length ? "" : " No graded picks yet: they appear here the morning after its first priced games.");
   } else if (ud) {
