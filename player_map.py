@@ -146,16 +146,25 @@ def resolve(rows, cfg, verbose=True, map_path=PLAYER_MAP_PATH):
             mp[pid] = {"pp_player_id": pid, "pp_name": r["player"], "pp_team": r["team"], "pp_pos": r["position"],
                        "nhl_id": nid, "nhl_name": nname, "method": how,
                        "first_seen": prev.get("first_seen") or today, "last_seen": today}
-        # Two PrizePicks players must never share one NHL player: unmap every side of a conflict.
+        # Two PrizePicks players must never share one NHL player. One exception: PrizePicks sometimes gives a
+        # player a new id (usually after a trade). If exactly one of them is on today's board and was just
+        # matched, and the other hasn't been on the board today, the new id takes over and the old one is
+        # unmapped. Otherwise (both on today's board) it's a real clash: unmap the new side, as before.
         owners = {}
         for pid_, e in mp.items():
             if e.get("nhl_id"):
                 owners.setdefault(e["nhl_id"], []).append(pid_)
         for nid, pids in owners.items():
             if len(pids) > 1:
-                for pid_ in pids:
-                    if pid_ in need:
-                        mp[pid_].update(nhl_id="", nhl_name="", method=f"conflict({nid})")
+                new_ids = [p for p in pids if p in need]
+                old_ids = [p for p in pids if p not in need]
+                if len(new_ids) == 1 and old_ids and all(mp[p].get("last_seen", "") < today for p in old_ids):
+                    for p in old_ids:
+                        mp[p].update(nhl_id="", nhl_name="", method=f"replaced_by({new_ids[0]})")
+                    mp[new_ids[0]]["method"] = f"{mp[new_ids[0]]['method']}+new_id"
+                    continue
+                for pid_ in new_ids:
+                    mp[pid_].update(nhl_id="", nhl_name="", method=f"conflict({nid})")
         if verbose:
             new = [mp[p] for p in need]
             print(f"player map: {len(new)} new/unresolved players looked up -> "
