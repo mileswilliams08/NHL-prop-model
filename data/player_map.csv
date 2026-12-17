@@ -2,7 +2,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 348910,A.J. Greer,ANA,F,8478421,A.J. Greer,exact,2026-10-20,2026-12-16
 218287,Alex Killorn,ANA,F,8473986,Alex Killorn,exact,2026-10-20,2026-12-16
 268295,Beckett Sennecke,ANA,F,8484762,Beckett Sennecke,exact,2026-10-19,2026-12-16
-215935,Cutter Gauthier,ANA,F,8483445,Cutter Gauthier,exact,2026-10-19,2026-12-12
+215935,Cutter Gauthier,ANA,F,8483445,Cutter Gauthier,exact,2026-10-19,2026-12-17
 272312,Drew Helleson,ANA,D,8481563,Drew Helleson,exact,2026-11-05,2026-11-15
 286762,Ian Moore,ANA,D,8482178,Ian Moore,exact,2026-12-04,2026-12-06
 218355,Jackson LaCombe,ANA,D,8481605,Jackson LaCombe,exact,2026-10-19,2026-12-16
@@ -92,7 +92,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 226405,Taylor Hall,CAR,F,8475791,Taylor Hall,exact,2026-10-17,2026-12-13
 218684,William Carrier,CAR,F,8477478,William Carrier,exact,2026-10-20,2026-12-17
 218255,Adam Fantilli,CBJ,F,8484166,Adam Fantilli,exact,2026-10-17,2026-12-17
-350236,Cam Talbot,CBJ,G,8475660,Cam Talbot,exact,2026-10-18,2026-12-12
+350236,Cam Talbot,CBJ,G,8475660,Cam Talbot,exact,2026-10-18,2026-12-17
 265265,Charlie Coyle,CBJ,F,8475745,Charlie Coyle,exact,2026-10-17,2026-12-17
 218260,Cole Sillinger,CBJ,F,8482705,Cole Sillinger,exact,2026-10-20,2026-12-10
 305144,Conor Garland,CBJ,F,8478856,Conor Garland,exact,2026-10-17,2026-11-05
@@ -151,7 +151,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 267760,Ryan Greene,CHI,F,8483450,Ryan Greene,exact,2026-11-22,2026-11-22
 267615,Sam Rinzel,CHI,D,8483506,Sam Rinzel,exact,2026-11-12,2026-12-03
 230115,Spencer Knight,CHI,G,8481519,Spencer Knight,exact,2026-10-17,2026-12-12
-216400,Tyler Bertuzzi,CHI,F,8477479,Tyler Bertuzzi,exact,2026-10-17,2026-12-12
+216400,Tyler Bertuzzi,CHI,F,8477479,Tyler Bertuzzi,exact,2026-10-17,2026-12-17
 218699,Wyatt Kaiser,CHI,D,8482176,Wyatt Kaiser,exact,2026-10-17,2026-11-30
 218244,Artturi Lehkonen,COL,F,8477476,Artturi Lehkonen,exact,2026-10-20,2026-12-16
 268525,Brent Burns,COL,D,8470613,Brent Burns,exact,2026-10-31,2026-12-08
