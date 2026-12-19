@@ -192,7 +192,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 358464,Kyle Burroughs,DAL,D,8477335,Kyle Burroughs,exact,2026-12-17,2026-12-17
 270877,Lian Bichsel,DAL,D,8483425,Lian Bichsel,exact,2026-10-17,2026-11-07
 230680,Mikko Rantanen,DAL,F,8478420,Mikko Rantanen,exact,2026-10-17,2026-12-19
-58482,Miro Heiskanen,DAL,D,8480036,Miro Heiskanen,exact,2026-10-19,2026-12-17
+58482,Miro Heiskanen,DAL,D,8480036,Miro Heiskanen,exact,2026-10-19,2026-12-19
 269472,Oskar Back,DAL,F,8480840,Oskar Bäck,exact,2026-11-22,2026-12-19
 58673,Radek Faksa,DAL,F,8476889,Radek Faksa,exact,2026-11-17,2026-11-28
 58484,Roope Hintz,DAL,F,8478449,Roope Hintz,exact,2026-10-17,2026-12-17
@@ -298,7 +298,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 184136,Jesper Wallstedt,MIN,G,8482661,Jesper Wallstedt,exact,2026-10-18,2026-12-19
 218247,Joel Eriksson Ek,MIN,F,8478493,Joel Eriksson Ek,exact,2026-10-18,2026-12-19
 61319,Jonas Brodin,MIN,D,8476463,Jonas Brodin,exact,2026-10-18,2026-12-03
-218246,Kirill Kaprizov,MIN,F,8478864,Kirill Kaprizov,exact,2026-10-18,2026-12-12
+218246,Kirill Kaprizov,MIN,F,8478864,Kirill Kaprizov,exact,2026-10-18,2026-12-19
 218313,Marcus Foligno,MIN,F,8475220,Marcus Foligno,exact,2026-11-14,2026-12-19
 218697,Matt Boldy,MIN,F,8481557,Matt Boldy,exact,2026-10-18,2026-12-19
 348665,Maxim Shabanov,MIN,F,8485702,Maxim Shabanov,exact,2026-11-06,2026-12-19
@@ -620,7 +620,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 218308,Jack McBain,UTA,F,8480855,Jack McBain,exact,2026-10-17,2026-12-17
 272319,John Marino,UTA,D,8478507,John Marino,exact,2026-10-19,2026-10-19
 268546,Kailer Yamamoto,UTA,F,8479977,Kailer Yamamoto,exact,2026-10-27,2026-11-28
-218436,Karel Vejmelka,UTA,G,8478872,Karel Vejmelka,exact,2026-10-17,2026-12-17
+218436,Karel Vejmelka,UTA,G,8478872,Karel Vejmelka,exact,2026-10-17,2026-12-19
 268547,Kevin Stenlund,UTA,F,8478831,Kevin Stenlund,exact,2026-11-03,2026-12-19
 216053,Lawson Crouse,UTA,F,8478474,Lawson Crouse,exact,2026-10-17,2026-12-19
 268943,Liam O'Brien,UTA,F,8477070,Liam O'Brien,exact,2026-11-14,2026-12-19
