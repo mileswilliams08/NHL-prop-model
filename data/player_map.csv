@@ -239,7 +239,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 125451,Mattias Ekholm,EDM,D,8475218,Mattias Ekholm,exact,2026-10-20,2026-12-17
 286720,Max Jones,EDM,F,8479368,Max Jones,exact,2026-11-09,2026-12-01
 348390,Owen Michaels,EDM,F,8486161,Owen Michaels,exact,2026-11-23,2026-12-19
-58026,Ryan Nugent-Hopkins,EDM,F,8476454,Ryan Nugent-Hopkins,exact,2026-10-22,2026-12-14
+58026,Ryan Nugent-Hopkins,EDM,F,8476454,Ryan Nugent-Hopkins,exact,2026-10-22,2026-12-19
 348258,Ryan Shea,EDM,D,8478854,Ryan Shea,exact,2026-10-26,2026-11-22
 236292,Trent Frederic,EDM,F,8479365,Trent Frederic,exact,2026-10-28,2026-12-14
 286542,Tristan Jarry,EDM,G,8477465,Tristan Jarry,exact,2026-10-17,2026-12-19
@@ -374,7 +374,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 272313,Nick Perbix,NSH,D,8480246,Nick Perbix,exact,2026-11-05,2026-11-17
 347988,Nils Hoglander,NSH,F,8481535,Nils Hoglander,exact,2026-11-15,2026-12-15
 283448,Reid Schaefer,NSH,F,8483513,Reid Schaefer,exact,2026-11-21,2026-12-10
-58326,Roman Josi,NSH,D,8474600,Roman Josi,exact,2026-10-17,2026-12-18
+58326,Roman Josi,NSH,D,8474600,Roman Josi,exact,2026-10-17,2026-12-19
 347989,Ross Colton,NSH,F,8479525,Ross Colton,exact,2026-10-17,2026-12-18
 218086,Ryan O'Reilly,NSH,F,8475158,Ryan O'Reilly,exact,2026-10-17,2026-12-18
 360855,Shane Wright,NSH,F,8483524,Shane Wright,exact,2026-11-07,2026-12-15
@@ -513,7 +513,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 224583,Kaapo Kakko,SEA,F,8481554,Kaapo Kakko,exact,2026-10-20,2026-12-18
 348315,Mackie Samoskevich,SEA,F,8482713,Mackie Samoskevich,exact,2026-10-20,2026-12-09
 361215,Matthew Wood,SEA,F,8484241,Matthew Wood,exact+new_id,2026-11-04,2026-12-17
-218284,Matty Beniers,SEA,F,8482665,Matty Beniers,exact,2026-10-17,2026-12-18
+218284,Matty Beniers,SEA,F,8482665,Matty Beniers,exact,2026-10-17,2026-12-19
 313431,Nikke Kokko,SEA,G,8483668,Nikke Kokko,exact,2026-12-03,2026-12-09
 218437,Philipp Grubauer,SEA,G,8475831,Philipp Grubauer,exact,2026-10-20,2026-12-15
 269029,Ryan Lindgren,SEA,D,8479324,Ryan Lindgren,exact,2026-11-19,2026-12-18
