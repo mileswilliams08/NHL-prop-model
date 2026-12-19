@@ -260,7 +260,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 218673,Gustav Forsling,FLA,D,8478055,Gustav Forsling,exact,2026-10-17,2026-12-19
 348253,Jacob Markstrom,FLA,G,8474593,Jacob Markstrom,exact,2026-10-17,2026-12-19
 348166,Lars Eller,FLA,F,8474189,Lars Eller,exact,2026-11-25,2026-12-08
-218665,Matthew Tkachuk,FLA,F,8479314,Matthew Tkachuk,exact,2026-10-17,2026-12-12
+218665,Matthew Tkachuk,FLA,F,8479314,Matthew Tkachuk,exact,2026-10-17,2026-12-19
 57954,Radko Gudas,FLA,D,8475462,Radko Gudas,exact,2026-11-14,2026-12-05
 218663,Sam Bennett,FLA,F,8477935,Sam Bennett,exact,2026-10-17,2026-12-19
 57853,Sam Reinhart,FLA,F,8477933,Sam Reinhart,exact,2026-10-17,2026-12-19
@@ -570,7 +570,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 57951,Brayden Point,TB,F,8478010,Brayden Point,exact,2026-10-17,2026-12-17
 273511,Charle-Edouard D'Astous,TB,D,8480426,Charle-Edouard D'Astous,exact,2026-10-29,2026-12-19
 222723,Conor Geekie,TB,F,8483447,Conor Geekie,exact,2026-11-05,2026-11-17
-350062,Dennis Hildeby,TB,G,8483710,Dennis Hildeby,exact,2026-11-07,2026-12-17
+350062,Dennis Hildeby,TB,G,8483710,Dennis Hildeby,exact,2026-11-07,2026-12-19
 184433,Emil Lilleberg,TB,D,8482929,Emil Lilleberg,exact,2026-10-29,2026-12-02
 218686,Erik Cernak,TB,D,8478416,Erik Cernak,exact,2026-10-23,2026-11-25
 236549,Gage Goncalves,TB,F,8482201,Gage Goncalves,exact,2026-11-22,2026-12-19
@@ -612,7 +612,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 348255,Zack MacEwen,TOR,F,8479772,Zack MacEwen,exact,2026-11-27,2026-12-05
 348318,Anders Lee,UTA,F,8475314,Anders Lee,exact,2026-10-17,2026-12-17
 348319,Andrew Peeke,UTA,D,8479369,Andrew Peeke,exact,2026-10-24,2026-12-03
-215510,Barrett Hayton,UTA,F,8480849,Barrett Hayton,exact,2026-10-17,2026-12-15
+215510,Barrett Hayton,UTA,F,8480849,Barrett Hayton,exact,2026-10-17,2026-12-19
 218280,Clayton Keller,UTA,F,8479343,Clayton Keller,exact,2026-10-17,2026-12-19
 272317,Dmitri Simashev,UTA,D,8484386,Dmitri Simashev,exact,2026-11-23,2026-12-14
 218263,Dylan Guenther,UTA,F,8482699,Dylan Guenther,exact,2026-10-27,2026-12-19
