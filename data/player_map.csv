@@ -115,7 +115,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 360187,Arsenii Sergeev,CGY,G,8482949,Arsenii Sergeev,exact,2026-10-31,2026-10-31
 312575,Aydar Suniev,CGY,F,8484234,Aydar Suniev,exact,2026-10-30,2026-12-19
 219391,Brayden Pachal,CGY,D,8481167,Brayden Pachal,exact,2026-12-05,2026-12-05
-270379,Devin Cooley,CGY,G,8482445,Devin Cooley,exact,2026-10-18,2026-12-11
+270379,Devin Cooley,CGY,G,8482445,Devin Cooley,exact,2026-10-18,2026-12-19
 218336,Dustin Wolf,CGY,G,8481692,Dustin Wolf,exact,2026-10-30,2026-12-17
 348817,Jake Middleton,CGY,D,8478136,Jake Middleton,exact,2026-10-22,2026-12-11
 231996,Joel Farabee,CGY,F,8480797,Joel Farabee,exact,2026-10-22,2026-12-17
@@ -184,7 +184,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 268013,Colin Blackwell,DAL,F,8476278,Colin Blackwell,exact,2026-10-25,2026-12-09
 357299,David Perron,DAL,F,8474102,David Perron,exact,2026-12-05,2026-12-12
 218700,Esa Lindell,DAL,D,8476902,Esa Lindell,exact,2026-10-17,2026-12-03
-218688,Jake Oettinger,DAL,G,8479979,Jake Oettinger,exact,2026-10-17,2026-12-15
+218688,Jake Oettinger,DAL,G,8479979,Jake Oettinger,exact,2026-10-17,2026-12-19
 58486,Jamie Benn,DAL,F,8473994,Jamie Benn,exact,2026-11-05,2026-11-15
 218696,Jason Robertson,DAL,F,8480027,Jason Robertson,exact,2026-10-17,2026-12-19
 64471,Joel Kiviranta,DAL,F,8481641,Joel Kiviranta,exact,2026-10-27,2026-10-27
@@ -234,6 +234,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 240350,Kasperi Kapanen,EDM,F,8477953,Kasperi Kapanen,exact,2026-10-20,2026-12-14
 57828,Leon Draisaitl,EDM,F,8477934,Leon Draisaitl,exact,2026-10-17,2026-12-19
 348257,Mathieu Joseph,EDM,F,8478472,Mathieu Joseph,exact,2026-10-24,2026-12-10
+374356,Matt Savoie,EDM,F,8483512,Matt Savoie,exact,2026-12-19,2026-12-19
 360349,Matt Tomkins,EDM,G,8477035,Matt Tomkins,exact,2026-11-01,2026-11-05
 125451,Mattias Ekholm,EDM,D,8475218,Mattias Ekholm,exact,2026-10-20,2026-12-17
 286720,Max Jones,EDM,F,8479368,Max Jones,exact,2026-11-09,2026-12-01
@@ -269,7 +270,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 57769,Adrian Kempe,LA,F,8477960,Adrian Kempe,exact,2026-10-17,2026-12-19
 173242,Alex Laferriere,LA,F,8482155,Alex Laferriere,exact,2026-10-17,2026-12-19
 267631,Alex Turcotte,LA,F,8481532,Alex Turcotte,exact,2026-12-11,2026-12-17
-268369,Anton Forsberg,LA,G,8476341,Anton Forsberg,exact,2026-10-17,2026-12-12
+268369,Anton Forsberg,LA,G,8476341,Anton Forsberg,exact,2026-10-17,2026-12-19
 302130,Artemi Panarin,LA,F,8478550,Artemi Panarin,exact,2026-10-17,2026-12-19
 221574,Brandt Clarke,LA,D,8482730,Brandt Clarke,exact,2026-10-22,2026-12-19
 272315,Cody Ceci,LA,D,8476879,Cody Ceci,exact,2026-11-17,2026-12-19
@@ -320,7 +321,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 286152,Jacob Fowler,MTL,G,8484170,Jacob Fowler,exact,2026-10-17,2026-12-19
 88751,Jake Evans,MTL,F,8478133,Jake Evans,exact,2026-11-30,2026-11-30
 223068,Jakub Dobes,MTL,G,8482487,Jakub Dobes,exact,2026-10-20,2026-12-18
-59156,Josh Anderson,MTL,F,8476981,Josh Anderson,exact,2026-10-27,2026-12-12
+59156,Josh Anderson,MTL,F,8476981,Josh Anderson,exact,2026-10-27,2026-12-19
 218237,Juraj Slafkovský,MTL,F,8483515,Juraj Slafkovský,exact,2026-10-17,2026-12-19
 87735,Kaiden Guhle,MTL,D,8482087,Kaiden Guhle,exact,2026-10-17,2026-11-21
 218366,Kirby Dach,MTL,F,8481523,Kirby Dach,exact,2026-10-23,2026-11-16
@@ -614,7 +615,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 348319,Andrew Peeke,UTA,D,8479369,Andrew Peeke,exact,2026-10-24,2026-12-03
 215510,Barrett Hayton,UTA,F,8480849,Barrett Hayton,exact,2026-10-17,2026-12-19
 218280,Clayton Keller,UTA,F,8479343,Clayton Keller,exact,2026-10-17,2026-12-19
-272317,Dmitri Simashev,UTA,D,8484386,Dmitri Simashev,exact,2026-11-23,2026-12-14
+272317,Dmitri Simashev,UTA,D,8484386,Dmitri Simashev,exact,2026-11-23,2026-12-19
 218263,Dylan Guenther,UTA,F,8482699,Dylan Guenther,exact,2026-10-27,2026-12-19
 218308,Jack McBain,UTA,F,8480855,Jack McBain,exact,2026-10-17,2026-12-17
 272319,John Marino,UTA,D,8478507,John Marino,exact,2026-10-19,2026-10-19
