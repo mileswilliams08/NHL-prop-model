@@ -1,600 +1,6 @@
 {
- "updated_at": "2026-12-20T19:55Z",
+ "updated_at": "2026-12-20T23:20Z",
  "lines": {
-  "2026-12-20|58482|toi": {
-   "line": 26.5,
-   "side": "under",
-   "prob": 0.5614,
-   "prob_cal": 0.5239,
-   "p_over": 0.4386,
-   "p_under": 0.5614,
-   "pp_proj_id": "18338215"
-  },
-  "2026-12-20|218262|toi": {
-   "line": 24.0,
-   "side": "under",
-   "prob": 0.6488,
-   "prob_cal": 0.558,
-   "p_over": 0.3512,
-   "p_under": 0.6488,
-   "pp_proj_id": "18338216"
-  },
-  "2026-12-20|216027|saves": {
-   "line": 22.5,
-   "side": "under",
-   "prob": 0.5858,
-   "prob_cal": 0.5334,
-   "p_over": 0.4142,
-   "p_under": 0.5858,
-   "pp_proj_id": "18350498"
-  },
-  "2026-12-20|359976|saves": {
-   "line": 22.5,
-   "side": "over",
-   "prob": 0.5897,
-   "prob_cal": 0.535,
-   "p_over": 0.5897,
-   "p_under": 0.4103,
-   "pp_proj_id": "18350528"
-  },
-  "2026-12-20|218261|toi": {
-   "line": 22.0,
-   "side": "under",
-   "prob": 0.5256,
-   "prob_cal": 0.51,
-   "p_over": 0.4744,
-   "p_under": 0.5256,
-   "pp_proj_id": "18338217"
-  },
-  "2026-12-20|60013|faceoffs": {
-   "line": 7.5,
-   "side": "under",
-   "prob": 0.5002,
-   "prob_cal": 0.5001,
-   "p_over": 0.4998,
-   "p_under": 0.5002,
-   "pp_proj_id": "18338503"
-  },
-  "2026-12-20|218696|sog": {
-   "line": 3.0,
-   "side": "over",
-   "prob": 0.5415,
-   "prob_cal": 0.5162,
-   "p_over": 0.4337,
-   "p_under": 0.3673,
-   "pp_proj_id": "18342232"
-  },
-  "2026-12-20|218261|sog": {
-   "line": 3.0,
-   "side": "over",
-   "prob": 0.53,
-   "prob_cal": 0.5117,
-   "p_over": 0.424,
-   "p_under": 0.3761,
-   "pp_proj_id": "18348674"
-  },
-  "2026-12-20|218354|hits": {
-   "line": 2.5,
-   "side": "under",
-   "prob": 0.6216,
-   "prob_cal": 0.5474,
-   "p_over": 0.3784,
-   "p_under": 0.6216,
-   "pp_proj_id": "18323946"
-  },
-  "2026-12-20|60013|hits": {
-   "line": 2.0,
-   "side": "under",
-   "prob": 0.5331,
-   "prob_cal": 0.5129,
-   "p_over": 0.3615,
-   "p_under": 0.4127,
-   "pp_proj_id": "18323929"
-  },
-  "2026-12-20|58484|sog": {
-   "line": 2.0,
-   "side": "under",
-   "prob": 0.5951,
-   "prob_cal": 0.5371,
-   "p_over": 0.3026,
-   "p_under": 0.4447,
-   "pp_proj_id": "18342233"
-  },
-  "2026-12-20|89328|sog": {
-   "line": 2.0,
-   "side": "under",
-   "prob": 0.5739,
-   "prob_cal": 0.5288,
-   "p_over": 0.3183,
-   "p_under": 0.4287,
-   "pp_proj_id": "18348673"
-  },
-  "2026-12-20|357294|sog": {
-   "line": 1.5,
-   "side": "under",
-   "prob": 0.5677,
-   "prob_cal": 0.5264,
-   "p_over": 0.4323,
-   "p_under": 0.5677,
-   "pp_proj_id": "18323791"
-  },
-  "2026-12-20|218264|sog": {
-   "line": 1.5,
-   "side": "under",
-   "prob": 0.5228,
-   "prob_cal": 0.5089,
-   "p_over": 0.4772,
-   "p_under": 0.5228,
-   "pp_proj_id": "18327434"
-  },
-  "2026-12-20|218262|sog": {
-   "line": 1.5,
-   "side": "under",
-   "prob": 0.5099,
-   "prob_cal": 0.5038,
-   "p_over": 0.4901,
-   "p_under": 0.5099,
-   "pp_proj_id": "18344505"
-  },
-  "2026-12-20|58486|sog": {
-   "line": 1.5,
-   "side": "under",
-   "prob": 0.5943,
-   "prob_cal": 0.5368,
-   "p_over": 0.4057,
-   "p_under": 0.5943,
-   "pp_proj_id": "18352252"
-  },
-  "2026-12-20|268497|blocks": {
-   "line": 0.5,
-   "side": "under",
-   "prob": 0.543,
-   "prob_cal": 0.5168,
-   "p_over": 0.457,
-   "p_under": 0.543,
-   "pp_proj_id": "18323766"
-  },
-  "2026-12-20|269472|blocks": {
-   "line": 0.5,
-   "side": "under",
-   "prob": 0.5589,
-   "prob_cal": 0.523,
-   "p_over": 0.4411,
-   "p_under": 0.5589,
-   "pp_proj_id": "18323767"
-  },
-  "2026-12-20|124195|blocks": {
-   "line": 0.5,
-   "side": "under",
-   "prob": 0.5882,
-   "prob_cal": 0.5344,
-   "p_over": 0.4118,
-   "p_under": 0.5882,
-   "pp_proj_id": "18323768"
-  },
-  "2026-12-20|218324|blocks": {
-   "line": 0.5,
-   "side": "over",
-   "prob": 0.5252,
-   "prob_cal": 0.5098,
-   "p_over": 0.5252,
-   "p_under": 0.4748,
-   "pp_proj_id": "18323785"
-  },
-  "2026-12-20|218571|toi": {
-   "line": 25.5,
-   "side": "under",
-   "prob": 0.5519,
-   "prob_cal": 0.5202,
-   "p_over": 0.4481,
-   "p_under": 0.5519,
-   "pp_proj_id": "18338219"
-  },
-  "2026-12-20|375348|saves": {
-   "line": 23.5,
-   "side": "under",
-   "prob": 0.604,
-   "prob_cal": 0.5405,
-   "p_over": 0.396,
-   "p_under": 0.604,
-   "pp_proj_id": "18350404"
-  },
-  "2026-12-20|171511|toi": {
-   "line": 19.25,
-   "side": "under",
-   "prob": 0.6089,
-   "prob_cal": 0.5425,
-   "p_over": 0.3911,
-   "p_under": 0.6089,
-   "pp_proj_id": "18338218"
-  },
-  "2026-12-20|218705|faceoffs": {
-   "line": 9.0,
-   "side": "under",
-   "prob": 0.7182,
-   "prob_cal": 0.5851,
-   "p_over": 0.2532,
-   "p_under": 0.6452,
-   "pp_proj_id": "18338504"
-  },
-  "2026-12-20|87159|faceoffs": {
-   "line": 9.0,
-   "side": "over",
-   "prob": 0.6042,
-   "prob_cal": 0.5406,
-   "p_over": 0.5401,
-   "p_under": 0.3539,
-   "pp_proj_id": "18338505"
-  },
-  "2026-12-20|268333|hits": {
-   "line": 4.5,
-   "side": "under",
-   "prob": 0.6629,
-   "prob_cal": 0.5635,
-   "p_over": 0.3371,
-   "p_under": 0.6629,
-   "pp_proj_id": "18323945"
-  },
-  "2026-12-20|279581|hits": {
-   "line": 3.5,
-   "side": "under",
-   "prob": 0.7738,
-   "prob_cal": 0.6068,
-   "p_over": 0.2262,
-   "p_under": 0.7738,
-   "pp_proj_id": "18323951"
-  },
-  "2026-12-20|348301|hits": {
-   "line": 3.0,
-   "side": "under",
-   "prob": 0.6302,
-   "prob_cal": 0.5508,
-   "p_over": 0.3053,
-   "p_under": 0.5204,
-   "pp_proj_id": "18323940"
-  },
-  "2026-12-20|363245|hits": {
-   "line": 3.0,
-   "side": "under",
-   "prob": 0.724,
-   "prob_cal": 0.5873,
-   "p_over": 0.2302,
-   "p_under": 0.6039,
-   "pp_proj_id": "18323948"
-  },
-  "2026-12-20|223040|hits": {
-   "line": 3.0,
-   "side": "under",
-   "prob": 0.5759,
-   "prob_cal": 0.5296,
-   "p_over": 0.3497,
-   "p_under": 0.4749,
-   "pp_proj_id": "18323960"
-  },
-  "2026-12-20|171511|sog": {
-   "line": 3.0,
-   "side": "under",
-   "prob": 0.5602,
-   "prob_cal": 0.5235,
-   "p_over": 0.3504,
-   "p_under": 0.4464,
-   "pp_proj_id": "18348675"
-  },
-  "2026-12-20|346506|hits": {
-   "line": 2.5,
-   "side": "under",
-   "prob": 0.5275,
-   "prob_cal": 0.5107,
-   "p_over": 0.4725,
-   "p_under": 0.5275,
-   "pp_proj_id": "18323942"
-  },
-  "2026-12-20|215854|sog": {
-   "line": 2.5,
-   "side": "under",
-   "prob": 0.5405,
-   "prob_cal": 0.5158,
-   "p_over": 0.4595,
-   "p_under": 0.5405,
-   "pp_proj_id": "18344025"
-  },
-  "2026-12-20|218575|sog": {
-   "line": 2.0,
-   "side": "under",
-   "prob": 0.5229,
-   "prob_cal": 0.5089,
-   "p_over": 0.3569,
-   "p_under": 0.391,
-   "pp_proj_id": "18348676"
-  },
-  "2026-12-20|218571|sog": {
-   "line": 2.0,
-   "side": "under",
-   "prob": 0.5465,
-   "prob_cal": 0.5181,
-   "p_over": 0.3389,
-   "p_under": 0.4083,
-   "pp_proj_id": "18348677"
-  },
-  "2026-12-20|218705|sog": {
-   "line": 1.5,
-   "side": "under",
-   "prob": 0.5805,
-   "prob_cal": 0.5314,
-   "p_over": 0.4195,
-   "p_under": 0.5805,
-   "pp_proj_id": "18340610"
-  },
-  "2026-12-20|305421|hits": {
-   "line": 0.5,
-   "side": "over",
-   "prob": 0.5744,
-   "prob_cal": 0.529,
-   "p_over": 0.5744,
-   "p_under": 0.4256,
-   "pp_proj_id": "18323699"
-  },
-  "2026-12-20|87159|hits": {
-   "line": 0.5,
-   "side": "over",
-   "prob": 0.5441,
-   "prob_cal": 0.5172,
-   "p_over": 0.5441,
-   "p_under": 0.4559,
-   "pp_proj_id": "18323700"
-  },
-  "2026-12-20|348299|hits": {
-   "line": 0.5,
-   "side": "over",
-   "prob": 0.5167,
-   "prob_cal": 0.5065,
-   "p_over": 0.5167,
-   "p_under": 0.4833,
-   "pp_proj_id": "18323708"
-  },
-  "2026-12-20|219290|hits": {
-   "line": 0.5,
-   "side": "over",
-   "prob": 0.5267,
-   "prob_cal": 0.5104,
-   "p_over": 0.5267,
-   "p_under": 0.4733,
-   "pp_proj_id": "18323709"
-  },
-  "2026-12-20|268332|blocks": {
-   "line": 0.5,
-   "side": "under",
-   "prob": 0.5174,
-   "prob_cal": 0.5068,
-   "p_over": 0.4826,
-   "p_under": 0.5174,
-   "pp_proj_id": "18323769"
-  },
-  "2026-12-20|222244|blocks": {
-   "line": 0.5,
-   "side": "under",
-   "prob": 0.6074,
-   "prob_cal": 0.5419,
-   "p_over": 0.3926,
-   "p_under": 0.6074,
-   "pp_proj_id": "18323770"
-  },
-  "2026-12-20|223040|blocks": {
-   "line": 0.5,
-   "side": "over",
-   "prob": 0.5175,
-   "prob_cal": 0.5068,
-   "p_over": 0.5175,
-   "p_under": 0.4825,
-   "pp_proj_id": "18323784"
-  },
-  "2026-12-20|218218|toi": {
-   "line": 25.5,
-   "side": "over",
-   "prob": 0.5297,
-   "prob_cal": 0.5116,
-   "p_over": 0.5297,
-   "p_under": 0.4703,
-   "pp_proj_id": "18338222"
-  },
-  "2026-12-20|218332|saves": {
-   "line": 23.5,
-   "side": "over",
-   "prob": 0.5401,
-   "prob_cal": 0.5157,
-   "p_over": 0.5401,
-   "p_under": 0.4599,
-   "pp_proj_id": "18349361"
-  },
-  "2026-12-20|57763|toi": {
-   "line": 21.5,
-   "side": "over",
-   "prob": 0.5912,
-   "prob_cal": 0.5356,
-   "p_over": 0.5912,
-   "p_under": 0.4088,
-   "pp_proj_id": "18338220"
-  },
-  "2026-12-20|302130|toi": {
-   "line": 20.75,
-   "side": "under",
-   "prob": 0.5957,
-   "prob_cal": 0.5373,
-   "p_over": 0.4043,
-   "p_under": 0.5957,
-   "pp_proj_id": "18338221"
-  },
-  "2026-12-20|218270|toi": {
-   "line": 20.5,
-   "side": "over",
-   "prob": 0.6273,
-   "prob_cal": 0.5496,
-   "p_over": 0.6273,
-   "p_under": 0.3727,
-   "pp_proj_id": "18338223"
-  },
-  "2026-12-20|86998|faceoffs": {
-   "line": 12.0,
-   "side": "over",
-   "prob": 0.5874,
-   "prob_cal": 0.5341,
-   "p_over": 0.5351,
-   "p_under": 0.3759,
-   "pp_proj_id": "18338506"
-  },
-  "2026-12-20|173242|hits": {
-   "line": 3.5,
-   "side": "under",
-   "prob": 0.6378,
-   "prob_cal": 0.5538,
-   "p_over": 0.3622,
-   "p_under": 0.6378,
-   "pp_proj_id": "18323931"
-  },
-  "2026-12-20|267635|hits": {
-   "line": 3.5,
-   "side": "under",
-   "prob": 0.7912,
-   "prob_cal": 0.6136,
-   "p_over": 0.2088,
-   "p_under": 0.7912,
-   "pp_proj_id": "18323949"
-  },
-  "2026-12-20|218294|hits": {
-   "line": 3.0,
-   "side": "under",
-   "prob": 0.6449,
-   "prob_cal": 0.5565,
-   "p_over": 0.2935,
-   "p_under": 0.533,
-   "pp_proj_id": "18323932"
-  },
-  "2026-12-20|305206|hits": {
-   "line": 3.0,
-   "side": "under",
-   "prob": 0.8229,
-   "prob_cal": 0.6259,
-   "p_over": 0.1514,
-   "p_under": 0.7033,
-   "pp_proj_id": "18323950"
-  },
-  "2026-12-20|92751|sog": {
-   "line": 3.0,
-   "side": "under",
-   "prob": 0.5616,
-   "prob_cal": 0.524,
-   "p_over": 0.3493,
-   "p_under": 0.4475,
-   "pp_proj_id": "18342234"
-  },
-  "2026-12-20|302130|sog": {
-   "line": 2.5,
-   "side": "under",
-   "prob": 0.5069,
-   "prob_cal": 0.5027,
-   "p_over": 0.4931,
-   "p_under": 0.5069,
-   "pp_proj_id": "18339602"
-  },
-  "2026-12-20|218218|sog": {
-   "line": 2.5,
-   "side": "under",
-   "prob": 0.534,
-   "prob_cal": 0.5132,
-   "p_over": 0.466,
-   "p_under": 0.534,
-   "pp_proj_id": "18340034"
-  },
-  "2026-12-20|268183|sog": {
-   "line": 2.0,
-   "side": "over",
-   "prob": 0.5255,
-   "prob_cal": 0.5099,
-   "p_over": 0.3946,
-   "p_under": 0.3564,
-   "pp_proj_id": "18348678"
-  },
-  "2026-12-20|86990|sog": {
-   "line": 2.0,
-   "side": "under",
-   "prob": 0.5092,
-   "prob_cal": 0.5036,
-   "p_over": 0.3674,
-   "p_under": 0.3812,
-   "pp_proj_id": "18348679"
-  },
-  "2026-12-20|86998|sog": {
-   "line": 2.0,
-   "side": "over",
-   "prob": 0.576,
-   "prob_cal": 0.5296,
-   "p_over": 0.4358,
-   "p_under": 0.3208,
-   "pp_proj_id": "18348680"
-  },
-  "2026-12-20|59042|sog": {
-   "line": 1.5,
-   "side": "over",
-   "prob": 0.5563,
-   "prob_cal": 0.522,
-   "p_over": 0.5563,
-   "p_under": 0.4437,
-   "pp_proj_id": "18338599"
-  },
-  "2026-12-20|218270|hits": {
-   "line": 0.5,
-   "side": "over",
-   "prob": 0.5994,
-   "prob_cal": 0.5388,
-   "p_over": 0.5994,
-   "p_under": 0.4006,
-   "pp_proj_id": "18323692"
-  },
-  "2026-12-20|92751|hits": {
-   "line": 0.5,
-   "side": "over",
-   "prob": 0.5791,
-   "prob_cal": 0.5308,
-   "p_over": 0.5791,
-   "p_under": 0.4209,
-   "pp_proj_id": "18323693"
-  },
-  "2026-12-20|272315|hits": {
-   "line": 0.5,
-   "side": "under",
-   "prob": 0.5488,
-   "prob_cal": 0.519,
-   "p_over": 0.4512,
-   "p_under": 0.5488,
-   "pp_proj_id": "18323702"
-  },
-  "2026-12-20|218294|blocks": {
-   "line": 0.5,
-   "side": "under",
-   "prob": 0.5589,
-   "prob_cal": 0.523,
-   "p_over": 0.4411,
-   "p_under": 0.5589,
-   "pp_proj_id": "18323764"
-  },
-  "2026-12-20|173242|blocks": {
-   "line": 0.5,
-   "side": "under",
-   "prob": 0.5288,
-   "prob_cal": 0.5112,
-   "p_over": 0.4712,
-   "p_under": 0.5288,
-   "pp_proj_id": "18323771"
-  },
-  "2026-12-20|267631|blocks": {
-   "line": 0.5,
-   "side": "under",
-   "prob": 0.6374,
-   "prob_cal": 0.5536,
-   "p_over": 0.3626,
-   "p_under": 0.6374,
-   "pp_proj_id": "18323772"
-  },
   "2026-12-20|226698|saves": {
    "line": 27.5,
    "side": "under",
@@ -675,15 +81,6 @@
    "p_over": 0.3386,
    "p_under": 0.4086,
    "pp_proj_id": "18348686"
-  },
-  "2026-12-20|347987|sog": {
-   "line": 2.0,
-   "side": "under",
-   "prob": 0.6034,
-   "prob_cal": 0.5403,
-   "p_over": 0.2965,
-   "p_under": 0.4511,
-   "pp_proj_id": "18348687"
   },
   "2026-12-20|216156|sog": {
    "line": 2.0,
@@ -794,21 +191,21 @@
    "pp_proj_id": "18323775"
   },
   "2026-12-20|309284|saves": {
-   "line": 25.5,
+   "line": 24.5,
    "side": "under",
-   "prob": 0.5738,
-   "prob_cal": 0.5288,
-   "p_over": 0.4262,
-   "p_under": 0.5738,
+   "prob": 0.5157,
+   "prob_cal": 0.5061,
+   "p_over": 0.4843,
+   "p_under": 0.5157,
    "pp_proj_id": "18350599"
   },
   "2026-12-20|218657|toi": {
-   "line": 23.25,
+   "line": 23.75,
    "side": "under",
-   "prob": 0.5436,
-   "prob_cal": 0.517,
-   "p_over": 0.4564,
-   "p_under": 0.5436,
+   "prob": 0.6208,
+   "prob_cal": 0.5471,
+   "p_over": 0.3792,
+   "p_under": 0.6208,
    "pp_proj_id": "18338228"
   },
   "2026-12-20|218655|toi": {
@@ -821,11 +218,11 @@
    "pp_proj_id": "18338229"
   },
   "2026-12-20|234283|faceoffs": {
-   "line": 11.0,
+   "line": 10.5,
    "side": "under",
-   "prob": 0.6449,
-   "prob_cal": 0.5565,
-   "p_over": 0.3214,
+   "prob": 0.5837,
+   "prob_cal": 0.5326,
+   "p_over": 0.4163,
    "p_under": 0.5837,
    "pp_proj_id": "18338507"
   },
@@ -856,15 +253,6 @@
    "p_under": 0.5903,
    "pp_proj_id": "18339981"
   },
-  "2026-12-20|268177|hits": {
-   "line": 3.0,
-   "side": "under",
-   "prob": 0.6603,
-   "prob_cal": 0.5625,
-   "p_over": 0.2811,
-   "p_under": 0.5464,
-   "pp_proj_id": "18323936"
-  },
   "2026-12-20|313780|hits": {
    "line": 3.0,
    "side": "under",
@@ -882,6 +270,15 @@
    "p_over": 0.3274,
    "p_under": 0.4699,
    "pp_proj_id": "18348681"
+  },
+  "2026-12-20|268177|hits": {
+   "line": 2.5,
+   "side": "under",
+   "prob": 0.5464,
+   "prob_cal": 0.5181,
+   "p_over": 0.4536,
+   "p_under": 0.5464,
+   "pp_proj_id": "18323936"
   },
   "2026-12-20|277945|hits": {
    "line": 2.5,
@@ -1243,15 +640,6 @@
    "p_under": 0.4499,
    "pp_proj_id": "18338237"
   },
-  "2026-12-20|231244|faceoffs": {
-   "line": 9.5,
-   "side": "over",
-   "prob": 0.5054,
-   "prob_cal": 0.5021,
-   "p_over": 0.5054,
-   "p_under": 0.4946,
-   "pp_proj_id": "18338511"
-  },
   "2026-12-20|218325|faceoffs": {
    "line": 9.0,
    "side": "under",
@@ -1260,6 +648,15 @@
    "p_over": 0.4016,
    "p_under": 0.4868,
    "pp_proj_id": "18338510"
+  },
+  "2026-12-20|231244|faceoffs": {
+   "line": 8.5,
+   "side": "over",
+   "prob": 0.614,
+   "prob_cal": 0.5445,
+   "p_over": 0.614,
+   "p_under": 0.386,
+   "pp_proj_id": "18338511"
   },
   "2026-12-20|286721|hits": {
    "line": 5.5,
