@@ -34,7 +34,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 63692,Hampus Lindholm,BOS,D,8476854,Hampus Lindholm,exact,2026-10-24,2026-11-17
 347842,JJ Peterka,BOS,F,8482175,JJ Peterka,exact,2026-10-19,2026-12-20
 315262,James Hagens,BOS,F,8485395,James Hagens,exact,2026-10-24,2026-12-20
-218357,Jeremy Swayman,BOS,G,8480280,Jeremy Swayman,exact,2026-10-17,2026-12-17
+218357,Jeremy Swayman,BOS,G,8480280,Jeremy Swayman,exact,2026-10-17,2026-12-20
 280227,Jonathan Aspirot,BOS,D,8481219,Jonathan Aspirot,exact,2026-12-01,2026-12-01
 219292,Mark Kastelic,BOS,F,8480355,Mark Kastelic,exact,2026-10-20,2026-12-20
 174798,Matthew Poitras,BOS,F,8483505,Matthew Poitras,exact,2026-11-25,2026-12-20
@@ -448,6 +448,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 272280,Tyler Kleven,OTT,D,8482095,Tyler Kleven,exact,2026-10-27,2026-11-25
 305145,Warren Foegele,OTT,F,8477998,Warren Foegele,exact,2026-10-22,2026-10-24
 349076,William Eklund,OTT,F,8482667,William Eklund,exact,2026-11-28,2026-11-28
+218338,Aleksei Kolosov,PHI,G,8482783,Aleksei Kolosov,exact,2026-12-20,2026-12-20
 305708,Alex Bump,PHI,F,8483731,Alex Bump,exact,2026-10-24,2026-10-28
 93845,Cam York,PHI,D,8481546,Cam York,exact,2026-10-27,2026-12-18
 268079,Christian Dvorak,PHI,F,8477989,Christian Dvorak,exact,2026-10-17,2026-12-20
