@@ -43,12 +43,12 @@ ud:121de35d-d4f0-4ca1-a801-8bed7807c99d,William Borgen,BOS,,8478840,Will Borgen,
 ud:8f549983-5ce7-49d9-8dc8-c87c0c6ebe25,Alex Lyon,BUF,G,8479312,Alex Lyon,exact,2026-11-14,2026-11-21
 ud:6f63c83c-6708-470d-a533-bbbe1733936f,Braden Schneider,BUF,,8482073,Braden Schneider,exact,2026-11-16,2026-12-20
 ud:c2ca47ad-b9d2-48f5-ad80-7566346b3a18,Colten Ellis,BUF,G,8481551,Colten Ellis,exact,2026-12-01,2026-12-18
-ud:69d2a8af-e16a-489b-bde4-81baa4519fbd,Conor Timmins,BUF,,8479982,Conor Timmins,exact,2026-11-14,2026-12-18
+ud:69d2a8af-e16a-489b-bde4-81baa4519fbd,Conor Timmins,BUF,,8479982,Conor Timmins,exact,2026-11-14,2026-12-20
 ud:595de850-b74d-4282-8c11-de9913cffa23,Jack Quinn,BUF,,8482097,Jack Quinn,exact,2026-11-14,2026-12-20
 ud:6cdadd93-cfda-463b-a65f-5727547bf2fe,Jason Zucker,BUF,,8475722,Jason Zucker,exact,2026-11-19,2026-12-15
 ud:1da3296d-cf58-4e10-ac41-15293accb915,Jiri Kulich,BUF,,8483468,Jiri Kulich,exact,2026-11-17,2026-12-20
 ud:40eecb9c-1f44-4ff7-a668-cdc5c8dfc6ec,Josh Doan,BUF,,8482659,Josh Doan,exact,2026-11-14,2026-12-20
-ud:8afac7b7-5ce7-4a20-a6ff-964aba336f2a,Josh Norris,BUF,,8480064,Josh Norris,exact,2026-12-03,2026-12-06
+ud:8afac7b7-5ce7-4a20-a6ff-964aba336f2a,Josh Norris,BUF,,8480064,Josh Norris,exact,2026-12-03,2026-12-20
 ud:f2343bf7-901f-4c3a-9c2c-d05e037fc17a,Konsta Helenius,BUF,,8484797,Konsta Helenius,exact,2026-12-04,2026-12-04
 ud:bbd4fd45-6551-43ed-bdbc-cc8232c3c87e,Mattias Samuelsson,BUF,,8480807,Mattias Samuelsson,exact,2026-11-14,2026-12-04
 ud:47c23ec3-ba39-4f37-87cc-96c5add9b893,Noah Ostlund,BUF,,8483500,Noah Ostlund,exact,2026-11-14,2026-11-25
@@ -146,10 +146,10 @@ ud:4e8e3ef3-23dd-4aec-beff-5ba4f44d3f7f,Sam Malinski,COL,,8484258,Sam Malinski,e
 ud:b7d1d221-12fa-44cf-8fae-41c2d1045937,Scott Wedgewood,COL,G,8475809,Scott Wedgewood,exact,2026-11-19,2026-12-18
 ud:4fddaccc-1847-45a2-baa7-b8ea4abc37fa,T.J. Hughes,COL,,8486171,T.J. Hughes,exact,2026-11-14,2026-12-20
 ud:f5582e2e-73b4-4943-bf78-45d1dea5ba78,Arttu Hyry,DAL,,8484938,Arttu Hyry,exact,2026-11-14,2026-12-19
-ud:7e12db37-e745-43c4-a237-9ac89f5ab4bb,Casey DeSmith,DAL,G,8479193,Casey DeSmith,exact,2026-11-15,2026-12-17
+ud:7e12db37-e745-43c4-a237-9ac89f5ab4bb,Casey DeSmith,DAL,G,8479193,Casey DeSmith,exact,2026-11-15,2026-12-20
 ud:4002e3d1-9f28-4913-97de-612a6ca97843,Esa Lindell,DAL,,8476902,Esa Lindell,exact,2026-11-14,2026-12-20
 ud:f09bbbe3-6dd9-48ba-8a27-f82259604e25,Jake Oettinger,DAL,G,8479979,Jake Oettinger,exact,2026-11-14,2026-12-19
-ud:774f47be-d8cc-4dc0-bc5a-a473785438a5,Jamie Benn,DAL,,8473994,Jamie Benn,exact,2026-11-14,2026-12-05
+ud:774f47be-d8cc-4dc0-bc5a-a473785438a5,Jamie Benn,DAL,,8473994,Jamie Benn,exact,2026-11-14,2026-12-20
 ud:7256577b-bfd6-4784-ae97-4ec6f08f4906,Jason Robertson,DAL,,8480027,Jason Robertson,exact,2026-11-14,2026-12-20
 ud:9dfc0c75-4e74-4fbd-b401-04fa83be5b39,Justin Hryckowian,DAL,,8484829,Justin Hryckowian,exact,2026-12-03,2026-12-15
 ud:6840ec29-377b-42fe-b369-13ba41a03a27,Mikko Rantanen,DAL,,8478420,Mikko Rantanen,exact,2026-11-14,2026-12-19
@@ -178,7 +178,7 @@ ud:f789da62-e10c-4c02-ac97-628712fa4cbe,Viktor Arvidsson,DET,,8478042,Viktor Arv
 ud:3c5af446-d528-4801-9112-5c59dd215ac2,Colton Dach,EDM,,8482703,Colton Dach,exact,2026-11-14,2026-12-20
 ud:d81ea5b3-9553-47fa-ac7f-fa68faf170a7,Connor McDavid,EDM,,8478402,Connor McDavid,exact,2026-11-14,2026-12-20
 ud:41f77780-fc2f-4a95-bf62-8cae9da78e31,Connor Murphy,EDM,,8476473,Connor Murphy,exact,2026-11-14,2026-12-20
-ud:25324f52-6c01-4351-8f2a-821abfabc9a3,Devon Levi,EDM,G,8482221,Devon Levi,exact,2026-11-14,2026-12-17
+ud:25324f52-6c01-4351-8f2a-821abfabc9a3,Devon Levi,EDM,G,8482221,Devon Levi,exact,2026-11-14,2026-12-20
 ud:9c34b168-1a29-4dd7-911a-be53eb23d22d,Evan Bouchard,EDM,,8480803,Evan Bouchard,exact,2026-11-14,2026-12-20
 ud:d4b6847e-f0bd-4c09-8d47-22a77301d62e,Isaac Howard,EDM,,8483455,Isaac Howard,exact,2026-12-01,2026-12-01
 ud:eca0a077-6aec-4052-a27a-ceae20a78fd1,Kasperi Kapanen,EDM,,8477953,Kasperi Kapanen,exact,2026-11-14,2026-12-20
@@ -214,7 +214,7 @@ ud:721c48cf-75a5-4390-af3d-fdd0bce558a5,Drew Doughty,LAK,,8474563,Drew Doughty,e
 ud:b9f9064e-f000-4434-a021-8516dee5d614,Erik Gustafsson,LAK,,8476979,Erik Gustafsson,exact,2026-11-17,2026-12-15
 ud:f5f822bf-f3f6-4e4f-844f-76adc334dc9a,Erik Haula,LAK,,8475287,Erik Haula,exact,2026-11-17,2026-12-15
 ud:9c3b3ddd-b390-40b5-b571-0b77418fa869,Joel Armia,LAK,,8476469,Joel Armia,exact,2026-12-09,2026-12-12
-ud:b1f98c05-ee80-4de9-97f1-ad849f399a46,Joel Edmundson,LAK,,8476441,Joel Edmundson,exact,2026-11-21,2026-12-19
+ud:b1f98c05-ee80-4de9-97f1-ad849f399a46,Joel Edmundson,LAK,,8476441,Joel Edmundson,exact,2026-11-21,2026-12-20
 ud:90deaa74-511b-479b-9257-47d68dcae062,Kevin Fiala,LAK,,8477942,Kevin Fiala,exact,2026-11-14,2026-12-20
 ud:056845d7-358b-4af5-a330-d43f58568115,Mats Zuccarello,LAK,,8475692,Mats Zuccarello,exact,2026-11-14,2026-12-17
 ud:29c08335-7944-4d21-b0f6-f2d8b2c417e0,Mikey Anderson,LAK,,8479998,Mikey Anderson,exact,2026-11-14,2026-12-20
@@ -275,13 +275,13 @@ ud:cd86dbe1-642d-46a2-9330-a218d7af6e7f,Brady Skjei,NSH,,8476869,Brady Skjei,exa
 ud:0b9402f2-d50b-4969-800c-1f94a2ec5dda,Filip Forsberg,NSH,,8476887,Filip Forsberg,exact,2026-11-15,2026-12-20
 ud:f64b37ba-b17c-46c3-95b7-5f9f33d733c8,Jack Drury,NSH,,8480835,Jack Drury,exact,2026-11-15,2026-11-15
 ud:f0e31ee7-6725-4a19-ae11-c0bc0b760f5f,Jonathan Marchessault,NSH,,8476539,Jonathan Marchessault,exact,2026-11-17,2026-12-20
-ud:b92abab7-51e5-41d5-b939-7944b2087c1f,Justus Annunen,NSH,G,8481020,Justus Annunen,exact,2026-11-28,2026-12-06
+ud:b92abab7-51e5-41d5-b939-7944b2087c1f,Justus Annunen,NSH,G,8481020,Justus Annunen,exact,2026-11-28,2026-12-20
 ud:085a25e9-3d57-4061-87e6-c4d28c63e740,Juuse Saros,NSH,G,8477424,Juuse Saros,exact,2026-11-15,2026-12-18
 ud:3196cd89-8f47-40c9-b6a7-694bf13df57e,Mavrik Bourque,NSH,,8482145,Mavrik Bourque,exact,2026-11-15,2026-12-20
 ud:6ce07a99-d55c-4efc-a554-2c700e6acb46,Nick Perbix,NSH,,8480246,Nick Perbix,exact,2026-11-17,2026-11-17
 ud:cd273597-472a-4a95-beab-6afc138ae1c8,Nils Hoglander,NSH,,8481535,Nils Hoglander,exact,2026-11-15,2026-12-18
 ud:71a0ed38-d678-4df1-9ec4-60c3383f5fea,Roman Josi,NSH,,8474600,Roman Josi,exact,2026-11-15,2026-12-20
-ud:9b771641-40bc-49ad-9944-e67f464120e5,Ross Colton,NSH,,8479525,Ross Colton,exact,2026-11-15,2026-12-18
+ud:9b771641-40bc-49ad-9944-e67f464120e5,Ross Colton,NSH,,8479525,Ross Colton,exact,2026-11-15,2026-12-20
 ud:5c44afcb-52fe-4c3b-a104-5b5cddf9d557,Ryan O'Reilly,NSH,,8475158,Ryan O'Reilly,exact,2026-11-15,2026-12-20
 ud:6f25e655-54bc-4aa8-8fe5-f627681fa0f9,Shane Wright,NSH,,8483524,Shane Wright,exact,2026-11-15,2026-12-18
 ud:cacd007c-ab7b-4212-aa07-b0bbebf835db,Steven Stamkos,NSH,,8474564,Steven Stamkos,exact,2026-11-15,2026-12-20
@@ -306,7 +306,7 @@ ud:54665cbf-eff3-4392-aea9-45a926e2b8e2,Tony DeAngelo,NYI,,8477950,Tony DeAngelo
 ud:f6bdded1-9d19-4c1a-8189-bc2f4fb05d8a,Victor Eklund,NYI,,8485388,Victor Eklund,exact,2026-11-14,2026-12-10
 ud:702d1f8f-8236-4ae5-bcfb-c4aeb07992e9,Adam Fox,NYR,,8479323,Adam Fox,exact,2026-11-16,2026-12-20
 ud:b3cb3703-6a44-4d04-87c3-ce9b87eb76de,Alexis Lafreniere,NYR,,8482109,Alexis Lafrenière,exact,2026-11-16,2026-12-20
-ud:4ba7412b-94d5-43e3-840a-97538180caa4,Dylan Garand,NYR,G,8482193,Dylan Garand,exact,2026-11-22,2026-12-16
+ud:4ba7412b-94d5-43e3-840a-97538180caa4,Dylan Garand,NYR,G,8482193,Dylan Garand,exact,2026-11-22,2026-12-20
 ud:13d5e08e-3bba-4198-920c-6f8ee1336f12,Eeli Tolvanen,NYR,,8480009,Eeli Tolvanen,exact,2026-11-28,2026-12-05
 ud:0f8dff31-415f-4ecb-aec5-fd3cf6811709,Gabe Perreault,NYR,,8484210,Gabe Perreault,exact,2026-11-16,2026-12-20
 ud:09611953-a87b-404d-b0eb-f7383579965d,J.T. Miller,NYR,,8476468,J.T. Miller,exact,2026-11-16,2026-12-20
@@ -435,6 +435,7 @@ ud:d26f76b0-16b5-48e7-a334-7e4ceff7743d,Jake Guentzel,TBL,,8477404,Jake Guentzel
 ud:15129ae2-d6ac-40d7-b24c-3714aba7ede8,Jakob Pelletier,TBL,,8481592,Jakob Pelletier,exact,2026-12-10,2026-12-10
 ud:d1023827-0aa8-4727-9b39-ab65a78c0169,Jeff Viel,TBL,,8479705,Jeffrey Viel,lastname,2026-12-12,2026-12-13
 ud:4577ee6c-1c38-40a7-b39b-82383e50301d,John Carlson,TBL,,8474590,John Carlson,exact,2026-11-14,2026-12-20
+ud:f8833da7-ffa0-4424-b435-3684c73cbf8c,Mads Sogaard,TBL,G,8481544,Mads Sogaard,exact,2026-12-20,2026-12-20
 ud:f1363354-9f41-47f7-a3ef-7bcf1db0b8f3,Nikita Kucherov,TBL,,8476453,Nikita Kucherov,exact,2026-11-14,2026-12-20
 ud:d842d16b-67da-45a9-b859-55cd334cc88c,Pontus Holmberg,TBL,,8480995,Pontus Holmberg,exact,2026-11-14,2026-11-22
 ud:fbed774c-bd25-4f33-bf95-374bc76c7d2d,Ryan McDonagh,TBL,,8474151,Ryan McDonagh,exact,2026-11-22,2026-12-20
@@ -523,7 +524,7 @@ ud:9662b95d-c387-4090-85f7-c34ed50131f6,Isak Rosen,WPG,,8482765,Isak Rosen,exact
 ud:f4d1e081-1349-4ac2-8326-338cd0a6b2d4,Josh Morrissey,WPG,,8477504,Josh Morrissey,exact,2026-11-17,2026-12-20
 ud:76eff508-5d3d-4980-88b9-532b3833b1ad,Kyle Connor,WPG,,8478398,Kyle Connor,exact,2026-11-17,2026-12-20
 ud:5542f41c-2f7f-451b-9d04-1517e1684d9f,Mark Scheifele,WPG,,8476460,Mark Scheifele,exact,2026-11-17,2026-12-20
-ud:87a6efc1-ca3d-45b7-8e41-6e2e475914ad,Morgan Barron,WPG,,8480289,Morgan Barron,exact,2026-11-30,2026-12-19
+ud:87a6efc1-ca3d-45b7-8e41-6e2e475914ad,Morgan Barron,WPG,,8480289,Morgan Barron,exact,2026-11-30,2026-12-20
 ud:29374544-9e67-4476-96ac-af2351e40a94,Neal Pionk,WPG,,8480145,Neal Pionk,exact,2026-11-17,2026-12-20
 ud:cea3a5f3-6411-43bd-a051-892de086dddd,Nico Daws,WPG,G,8482076,Nico Daws,exact,2026-11-19,2026-12-12
 ud:09723b32-d780-4e57-aa4a-e2298904d80b,Stuart Skinner,WPG,G,8479973,Stuart Skinner,exact,2026-11-17,2026-12-19
