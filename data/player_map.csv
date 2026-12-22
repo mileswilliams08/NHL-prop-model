@@ -525,7 +525,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 219884,Ryker Evans,SEA,D,8482858,Ryker Evans,exact,2026-10-30,2026-12-04
 58835,Vince Dunn,SEA,D,8478407,Vince Dunn,exact,2026-10-20,2026-12-10
 268356,Adam Gaudette,SJ,F,8478874,Adam Gaudette,exact,2026-11-06,2026-12-08
-268534,Alex Nedeljkovic,SJ,G,8477968,Alex Nedeljkovic,exact,2026-10-17,2026-12-11
+268534,Alex Nedeljkovic,SJ,G,8477968,Alex Nedeljkovic,exact,2026-10-17,2026-12-22
 271186,Alexander Wennberg,SJ,F,8477505,Alexander Wennberg,exact,2026-10-17,2026-12-19
 268427,Barclay Goodrow,SJ,F,8476624,Barclay Goodrow,exact,2026-10-24,2026-12-09
 367755,Brett Leason,SJ,F,8481517,Brett Leason,exact,2026-11-23,2026-11-24
@@ -540,7 +540,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 218257,Macklin Celebrini,SJ,F,8484801,Macklin Celebrini,exact,2026-10-17,2026-12-22
 348311,Mason Marchment,SJ,F,8478975,Mason Marchment,exact,2026-10-17,2026-12-22
 348312,Michael Kesselring,SJ,D,8480891,Michael Kesselring,exact,2026-10-20,2026-12-22
-269496,Michael Misa,SJ,F,8485402,Michael Misa,exact,2026-11-09,2026-12-14
+269496,Michael Misa,SJ,F,8485402,Michael Misa,exact,2026-11-09,2026-12-22
 272283,Sam Dickinson,SJ,D,8484806,Sam Dickinson,exact,2026-11-06,2026-12-01
 219288,Ty Dellandrea,SJ,F,8480848,Ty Dellandrea,exact,2026-11-21,2026-12-22
 218658,Tyler Toffoli,SJ,F,8475726,Tyler Toffoli,exact,2026-10-19,2026-12-19
