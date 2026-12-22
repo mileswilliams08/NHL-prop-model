@@ -197,6 +197,32 @@ def build_shadow(graded, k, field="shadow", label="LightGBM"):
     return out
 
 
+def backtest_rows(graded, k, csv_path):
+    """Challenger backtest picks (e.g. data/backtest/hits_light.csv from backtest_hits_light.py) in the same row
+    format as build_shadow, graded on the same lines, marked with "bt": "tuned" or "fair"."""
+    if not os.path.exists(csv_path):
+        return []
+    bt = pd.read_csv(csv_path)
+    res = {(str(r.game_date), str(int(float(r.nhl_game_id))), str(int(float(r.nhl_id))), r.category): r
+           for r in graded.itertuples() if r.category == "hits"}
+    code = {"hit": "h", "miss": "m", "push": "p"}
+    out = []
+    for b in bt.itertuples():
+        key = (str(b.game_date), str(b.nhl_game_id), str(b.nhl_id), "hits")
+        r = res.get(key)
+        if r is None or r.result not in code:
+            continue
+        a, L = float(r.actual), float(r.line)
+        sx = "p" if a == L else ("h" if (a > L) == (b.side == "over") else "m")
+        out.append({"d": key[0], "c": "hits", "pl": r.player, "tm": r.team, "l": L, "a": round(a, 2), "s": r.side,
+                    "x": code[r.result], "p": round(0.5 + k * (float(r.prob) - 0.5), 4), "pr": round(float(r.prob), 4),
+                    "m": round(float(r.model_mean), 3), "ss": b.side, "sx": sx, "sp": round(0.5 + k * (b.prob - 0.5), 4),
+                    "spr": float(b.prob), "sm": float(b.mean), "ox": code.get(r.blind_over, "p"), "ux": code.get(r.blind_under, "p"),
+                    "v": b.model, "bt": b.period, **tier_fields(key[0], key[1], key[2], "hits")})
+    print(f"  backtest: {len(out)} replayed picks from {os.path.relpath(csv_path)}")
+    return out
+
+
 def build_graded_pairs(cfg, graded, k):
     """Correlated TOI pairs from the earliest snapshot of each leg, with each leg's graded result."""
     res = {(str(r.game_date), str(r.nhl_game_id), str(r.nhl_id)): r.result
@@ -350,6 +376,7 @@ def main():
     for key, ch in (cfg.get("challengers") or {}).items():
         try:
             challengers[key] = {"label": ch.get("label", key), "rows": build_shadow(df, k_used, key, ch.get("label", key)),
+                                "backtest": backtest_rows(df, k_used, path("data", "backtest", f"{key}.csv")),
                                 "note": ch.get("note", "")}
         except Exception as e:
             print(f"challenger {key} results failed: {e!r}")

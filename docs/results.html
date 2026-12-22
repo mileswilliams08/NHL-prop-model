@@ -223,7 +223,9 @@ function render(data) {
       ? `${CHB[BOOK].about} Graded with its own side and probability on the same PrizePicks line as the official model. It is tracked
          only; the official picks never use it. Compare with the PrizePicks tab (Experimental, same prop).`
       : "New props still being validated. Their results are shown only here and are not counted in any other number on this page."}</div>
-    ${show("exp", exp, {rank: true})}
+    ${show("exp", exp, {rank: true}).replace(/<\/div>$/, CHB[BOOK] && CHB[BOOK].bt && CHB[BOOK].bt(DATA).length
+      ? ` <select id="exp-bt"><option value="live">Live only</option><option value="all">Live + all backtest</option>
+          <option value="bt">Backtest only</option></select></div>` : "</div>")}
     <div id="exp-out"></div>
     </div>
 
@@ -345,7 +347,28 @@ function render(data) {
         <td class="num">${pct(summarize(r.map(p => p.ox)).rate)}</td><td class="num">${pct(summarize(r.map(p => p.ux)).rate)}</td>
         <td class="num">${o.n}</td><td class="num">${pct(o.rate)}</td><td class="num">${u.n}</td><td class="num">${pct(u.rate)}</td></tr>`;
     }
-    document.getElementById("exp-out").innerHTML = h + `</tbody></table></div>`;
+    h += `</tbody></table></div>`;
+    if (CHB[BOOK] && BTMODE !== "live") {
+      const PER = [["tuned", "Backtest, Oct 17 – Nov 13", "the picks the setting was chosen on: flatters light pull"],
+                   ["fair", "Backtest, Nov 14 – Nov 26", "not used to choose it: fair"], ["live", "Live, Nov 27 on", "fair"]];
+      const per = PER.filter(([k]) => BTMODE === "all" || k !== "live");
+      h += `<div class="caveat"><b>By period</b> (same filters). "Official" is the official hits model on the same picks and lines.</div>
+        <div class="table-wrap"><table><thead><tr><th>Period</th><th class="num">Picks</th><th class="num">${CHB[BOOK].short} hit rate</th>
+        <th class="num">Official hit rate</th><th class="num">Disagreed</th><th class="num">${CHB[BOOK].short} on those</th>
+        <th class="num">Official on those</th><th>Note</th></tr></thead><tbody>`;
+      for (const [k, label, why] of per) {
+        const r = rows.filter(p => (p.bt || "live") === k), t = summarize(r.map(p => p.x)), o = summarize(r.map(p => p.ox0));
+        const dis = r.filter(p => p.s !== p.s0);
+        h += `<tr><td>${label}</td><td class="num">${t.n}</td><td class="num">${pct(t.rate)}</td><td class="num">${pct(o.rate)}</td>
+          <td class="num">${dis.length}</td><td class="num">${pct(summarize(dis.map(p => p.x)).rate)}</td>
+          <td class="num">${pct(summarize(dis.map(p => p.ox0)).rate)}</td><td class="caveat" style="margin:0">${why}</td></tr>`;
+      }
+      const t = summarize(rows.map(p => p.x)), o = summarize(rows.map(p => p.ox0)), dis = rows.filter(p => p.s !== p.s0);
+      h += `<tr><td><b>Combined</b></td><td class="num">${t.n}</td><td class="num">${pct(t.rate)}</td><td class="num">${pct(o.rate)}</td>
+        <td class="num">${dis.length}</td><td class="num">${pct(summarize(dis.map(p => p.x)).rate)}</td>
+        <td class="num">${pct(summarize(dis.map(p => p.ox0)).rate)}</td><td></td></tr></tbody></table></div>`;
+    }
+    document.getElementById("exp-out").innerHTML = h;
   };
 
   const drawFlag = () => {
@@ -610,9 +633,14 @@ const CHB = {
          about: "Every graded pick the LightGBM challenger priced (Time On Ice and Hits)."},
   hits_light: {name: "Hits (light pull)", short: "Light-pull", rows: d => ((d.challengers || {}).hits_light || {}).rows || [],
                about: `Every graded Hits pick priced by the official hits model with a lighter pull toward the position average
-                 (tracked since Nov 19, 2026; the backtest found it fits heavy hitters better).`},
+                 (tracked live since Nov 27, 2026; the backtest found it fits heavy hitters better). Use the last dropdown to add
+                 the backtest: every saved hits pick from Oct 17 – Nov 26 replayed with the light-pull projection, using only games
+                 before each pick.`,
+               bt: d => ((d.challengers || {}).hits_light || {}).backtest || []},
 };
 try { const b = localStorage.getItem("nhlBook"); if (b === "underdog" || b in CHB) BOOK = b; } catch (e) {}
+let BTMODE = "live";          // challenger tabs with a backtest: live / all (live + backtest) / bt (backtest only)
+try { BTMODE = localStorage.getItem("nhlBtMode") || "live"; } catch (e) {}
 let LTYPE = "";               // Underdog only: standard / goblin / demon filter ("" = all)
 let TIER = "";                // "" = all, else Top / Mid / Depth / Goalie (every section except pairs)
 try { TIER = localStorage.getItem("nhlTier") || ""; } catch (e) {}
@@ -648,8 +676,12 @@ function redraw() {
   document.querySelectorAll("#typetabs button").forEach(b => b.classList.toggle("on", b.dataset.t === LTYPE));
   if (lg) {
     // LightGBM's own pick on each line it priced, in the same shape as a graded pick
-    picks = CHB[BOOK].rows(DATA).map(r => ({d: r.d, pl: r.pl, tm: r.tm, op: "", c: r.c, l: r.l, m: r.sm, s: r.ss,
-      p: r.sp, pr: r.spr, a: r.a, x: r.sx, ox: r.ox, ux: r.ux, hd: 0, adj: 0, v: r.v, tr: r.tr, rk: r.rk, l10: r.l10}));
+    const bt = CHB[BOOK].bt ? CHB[BOOK].bt(DATA) : [];
+    if (!bt.length) BTMODE = "live";
+    const src = BTMODE === "bt" ? bt : BTMODE === "all" ? CHB[BOOK].rows(DATA).concat(bt) : CHB[BOOK].rows(DATA);
+    picks = src.map(r => ({d: r.d, pl: r.pl, tm: r.tm, op: "", c: r.c, l: r.l, m: r.sm, s: r.ss,
+      p: r.sp, pr: r.spr, a: r.a, x: r.sx, ox: r.ox, ux: r.ux, hd: 0, adj: 0, v: r.v, tr: r.tr, rk: r.rk, l10: r.l10,
+      bt: r.bt, s0: r.s, ox0: r.x}));
     note = `<b>${CHB[BOOK].name}:</b> the challenger's own picks, graded on the official model's PrizePicks lines.` +
       (picks.length ? "" : " No graded picks yet: they appear here the morning after its first priced games.");
   } else if (ud) {
@@ -676,8 +708,25 @@ function redraw() {
     note += ` <b>Tier: ${TIER}</b> (${n} of ${picks.length} picks).`;
   }
   picks = byTier(picks);
+  const keep = {};
+  ["exp-date", "exp-prop", "exp-prob", "exp-rank"].forEach(id => { const el = document.getElementById(id); if (el) keep[id] = el.value; });
   render(Object.assign({}, DATA, {picks: picks.map(p => raw && p.pr != null ? Object.assign({}, p, {p: p.pr}) : p),
                                   moves: byTier(DATA.moves), shadow: byTier(DATA.shadow)}));
+  let changed = false;
+  for (const [id, v] of Object.entries(keep)) {
+    const el = document.getElementById(id);
+    if (el && el.value !== v && [...el.options].some(o => o.value === v)) { el.value = v; changed = true; }
+  }
+  const btSel = document.getElementById("exp-bt");
+  if (btSel) {
+    btSel.value = BTMODE;
+    btSel.addEventListener("change", () => {
+      BTMODE = btSel.value;
+      try { localStorage.setItem("nhlBtMode", BTMODE); } catch (err) {}
+      redraw();
+    });
+  }
+  if (changed) document.getElementById("exp-date").dispatchEvent(new Event("change"));
 }
 document.getElementById("tiertabs").addEventListener("click", e => {
   const b = e.target.closest("button");
