@@ -155,7 +155,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 172023,Ryan Donato,CHI,F,8477987,Ryan Donato,exact,2026-11-22,2026-12-12
 267760,Ryan Greene,CHI,F,8483450,Ryan Greene,exact,2026-11-22,2026-11-22
 267615,Sam Rinzel,CHI,D,8483506,Sam Rinzel,exact,2026-11-12,2026-12-18
-230115,Spencer Knight,CHI,G,8481519,Spencer Knight,exact,2026-10-17,2026-12-12
+230115,Spencer Knight,CHI,G,8481519,Spencer Knight,exact,2026-10-17,2026-12-27
 216400,Tyler Bertuzzi,CHI,F,8477479,Tyler Bertuzzi,exact,2026-10-17,2026-12-18
 218699,Wyatt Kaiser,CHI,D,8482176,Wyatt Kaiser,exact,2026-10-17,2026-11-30
 218244,Artturi Lehkonen,COL,F,8477476,Artturi Lehkonen,exact,2026-10-20,2026-12-27
@@ -439,7 +439,7 @@ pp_player_id,pp_name,pp_team,pp_pos,nhl_id,nhl_name,method,first_seen,last_seen
 218220,Jake Sanderson,OTT,D,8482105,Jake Sanderson,exact,2026-10-21,2026-12-27
 357230,Jonas Johansson,OTT,G,8477992,Jonas Johansson,exact,2026-10-24,2026-11-01
 272276,Jordan Spence,OTT,D,8481606,Jordan Spence,exact,2026-12-27,2026-12-27
-218339,Linus Ullmark,OTT,G,8476999,Linus Ullmark,exact,2026-10-17,2026-12-12
+218339,Linus Ullmark,OTT,G,8476999,Linus Ullmark,exact,2026-10-17,2026-12-27
 268022,Michael Amadio,OTT,F,8478020,Michael Amadio,exact,2026-11-21,2026-12-12
 223367,Nick Cousins,OTT,F,8476393,Nick Cousins,exact,2026-10-27,2026-12-18
 272274,Nikolas Matinpalo,OTT,D,8484321,Nikolas Matinpalo,exact,2026-11-25,2026-12-18
