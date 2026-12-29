@@ -12129,3 +12129,26 @@ game_date,nhl_game_id,nhl_id,category,player,team,opp,position,line,odds_type,ad
 2026-12-27,2026020618,8484153,sog,Leo Carlsson,ANA,COL,F,2.0,standard,False,True,2.3046,0.3988,0.3527,over,0.5307,2,1182,push,push,push,2026-12-27T16:12:29.710560+00:00,baseline-2,18543342
 2026-12-27,2026020618,8484258,hits,Sam Malinski,COL,ANA,D,0.5,standard,False,False,0.7848,0.5171,0.4829,over,0.5171,0,1135,miss,miss,hit,2026-12-27T16:12:29.710560+00:00,baseline-2,18526811
 2026-12-27,2026020618,8484859,sog,Stian Solberg,ANA,COL,D,1.5,standard,True,True,1.7989,0.5225,0.4775,over,0.5225,3,1100,hit,hit,miss,2026-12-27T16:12:29.710560+00:00,baseline-2,18517732
+2026-12-28,2026020619,8473422,hits,Nick Foligno,MIN,VGK,F,2.5,standard,False,False,1.9645,0.3126,0.6874,under,0.6874,4,659,miss,hit,miss,2026-12-28T13:50:28.402277+00:00,baseline-2,18560108
+2026-12-28,2026020619,8475220,hits,Marcus Foligno,MIN,VGK,F,3.0,standard,False,False,2.8572,0.3233,0.5017,under,0.6082,6,840,miss,hit,miss,2026-12-28T13:50:28.402277+00:00,baseline-2,18560107
+2026-12-28,2026020619,8475913,sog,Mark Stone,VGK,MIN,F,1.5,standard,True,True,1.7554,0.5103,0.4897,over,0.5103,1,1110,miss,miss,hit,2026-12-28T15:50:44.301104+00:00,baseline-2,18578023
+2026-12-28,2026020619,8476399,sog,Blake Coleman,MIN,VGK,F,1.5,standard,True,True,2.0045,0.5771,0.4229,over,0.5771,2,1079,hit,hit,miss,2026-12-28T13:50:28.402277+00:00,baseline-2,18558711
+2026-12-28,2026020619,8476448,blocks,William Karlsson,VGK,MIN,F,0.5,standard,False,False,0.7082,0.4952,0.5048,under,0.5048,1,939,miss,hit,miss,2026-12-28T13:50:28.402277+00:00,baseline-2,18560283
+2026-12-28,2026020619,8476448,faceoffs,William Karlsson,VGK,MIN,F,7.5,standard,False,False,7.4315,0.4561,0.5439,under,0.5439,11,939,miss,hit,miss,2026-12-28T13:50:28.402277+00:00,baseline-2,18559096
+2026-12-28,2026020619,8476881,sog,Tomas Hertl,VGK,MIN,F,2.0,standard,False,True,2.0276,0.3299,0.4171,under,0.5584,1,990,hit,miss,hit,2026-12-28T13:50:28.402277+00:00,baseline-2,18572609
+2026-12-28,2026020619,8477447,sog,Shea Theodore,VGK,MIN,D,1.5,standard,True,True,1.6163,0.4695,0.5305,under,0.5305,4,1458,miss,hit,miss,2026-12-28T13:50:28.402277+00:00,baseline-2,18558700
+2026-12-28,2026020619,8477447,toi,Shea Theodore,VGK,MIN,D,22.5,standard,False,False,22.4708,0.4954,0.5046,under,0.5046,24.3,1458,miss,hit,miss,2026-12-28T13:50:28.402277+00:00,baseline-2,18558042
+2026-12-28,2026020619,8477451,blocks,Ryan Hartman,MIN,VGK,F,0.5,standard,False,False,0.8646,0.5632,0.4368,over,0.5632,0,689,miss,miss,hit,2026-12-28T13:50:28.402277+00:00,baseline-2,18560276
+2026-12-28,2026020619,8477451,sog,Ryan Hartman,MIN,VGK,F,2.0,standard,False,True,2.062,0.3386,0.4086,under,0.5468,1,689,hit,miss,hit,2026-12-28T13:50:28.402277+00:00,baseline-2,18572607
+2026-12-28,2026020619,8478403,sog,Jack Eichel,VGK,MIN,F,3.0,standard,False,True,2.8201,0.3154,0.4824,under,0.6047,1,1180,hit,miss,hit,2026-12-28T13:50:28.402277+00:00,baseline-2,18572608
+2026-12-28,2026020619,8478403,toi,Jack Eichel,VGK,MIN,F,21.75,standard,False,False,22.1565,0.564,0.436,over,0.564,19.67,1180,miss,miss,hit,2026-12-28T13:50:28.402277+00:00,baseline-2,18558043
+2026-12-28,2026020619,8478493,faceoffs,Joel Eriksson Ek,MIN,VGK,F,10.0,standard,False,False,9.4398,0.3569,0.54,under,0.6021,13,1110,miss,hit,miss,2026-12-28T13:50:28.402277+00:00,baseline-2,18559097
+2026-12-28,2026020619,8478493,sog,Joel Eriksson Ek,MIN,VGK,F,2.5,standard,True,True,2.8499,0.524,0.476,over,0.524,1,1110,miss,miss,hit,2026-12-28T13:50:28.402277+00:00,baseline-2,18550180
+2026-12-28,2026020619,8478864,sog,Kirill Kaprizov,MIN,VGK,F,2.5,standard,True,True,2.5071,0.4472,0.5528,under,0.5528,2,1197,hit,miss,hit,2026-12-28T13:50:28.402277+00:00,baseline-2,18550185
+2026-12-28,2026020619,8478864,toi,Kirill Kaprizov,MIN,VGK,F,20.75,standard,False,False,21.2525,0.5789,0.4211,over,0.5789,19.95,1197,miss,miss,hit,2026-12-28T13:50:28.402277+00:00,baseline-2,18558097
+2026-12-28,2026020619,8479406,saves,Filip Gustavsson,MIN,VGK,G,23.5,standard,True,False,22.8548,0.4515,0.5485,under,0.5485,17,3632,hit,miss,hit,2026-12-28T13:50:28.402277+00:00,baseline-2,18566402
+2026-12-28,2026020619,8480800,toi,Quinn Hughes,MIN,VGK,D,28.75,standard,False,False,28.5421,0.4672,0.5328,under,0.5328,26.33,1580,hit,miss,hit,2026-12-28T13:50:28.402277+00:00,baseline-2,18558096
+2026-12-28,2026020619,8481557,sog,Matt Boldy,MIN,VGK,F,3.0,standard,False,True,3.2337,0.3991,0.3991,under,0.5,4,1232,miss,hit,miss,2026-12-28T13:50:28.402277+00:00,baseline-2,18572606
+2026-12-28,2026020619,8484803,sog,Trevor Connelly,VGK,MIN,F,2.0,standard,False,True,2.1073,0.35,0.3976,under,0.5319,2,1017,push,push,push,2026-12-28T13:50:28.402277+00:00,baseline-2,18572610
+2026-12-28,2026020619,8485702,hits,Maxim Shabanov,MIN,VGK,F,0.5,standard,False,False,0.8376,0.5385,0.4615,over,0.5385,1,955,hit,hit,miss,2026-12-28T13:50:28.402277+00:00,baseline-2,18560197
+2026-12-28,2026020619,8485702,sog,Maxim Shabanov,MIN,VGK,F,1.5,standard,True,True,1.5355,0.4448,0.5552,under,0.5552,2,955,miss,hit,miss,2026-12-28T13:50:28.402277+00:00,baseline-2,18572304
